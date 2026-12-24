@@ -4,9 +4,9 @@ A record of what AI has done for humanity so far.
 
 ## Entries
 
-Each achievement has its own file in [`entries/`](entries), grouped by field, with its evidence, sources and caveats. See [the Nazca geoglyphs](entries/culture/nazca-geoglyphs.md) for an example.
+Each entry has its own folder in [`entries/`](entries), grouped by field, with its sources and caveats. Where there are numbers, each main claim has a CSV and a simple chart, so you can check it yourself. See [the Nazca geoglyphs](entries/culture/nazca-geoglyphs/README.md) for an example.
 
-To add one, copy [the template](entries/TEMPLATE.md) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
+To add one, copy [the template](entries/TEMPLATE) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

@@ -1,27 +1,41 @@
 # Adding an entry
 
-Each achievement is one Markdown file, stored by field:
+Each achievement or detriment has its own folder, stored by field. It holds the entry, plus a CSV and a chart for each main claim that has numbers:
 
 ```
 entries/
-  TEMPLATE.md
+  TEMPLATE/
   culture/
-    nazca-geoglyphs.md
+    nazca-geoglyphs/
+      README.md
+      known-geoglyphs.csv
+      known-geoglyphs.svg
+      discovery-rate.csv
+      discovery-rate.svg
+      ...
 ```
 
-1. Copy the template, creating the field's folder if it doesn't exist yet:
+The [README](README.md) says what belongs in the record.
+
+1. Copy the template folder, creating the field's folder if it doesn't exist yet:
 
    ```
    mkdir -p entries/health
-   cp entries/TEMPLATE.md entries/health/short-name.md
+   cp -r entries/TEMPLATE entries/health/short-name
    ```
 
-2. Fill in every section and delete the comments. [The Nazca entry](entries/culture/nazca-geoglyphs.md) shows a finished one.
-3. Open a pull request.
+2. Replace the sample CSV with one CSV for each claim, named after what it shows. Then draw the charts. This needs Python 3.9 or later and nothing else:
+
+   ```
+   python3 tools/make_charts.py
+   ```
+
+3. Fill in every section of the entry's `README.md` and delete the comments. [The Nazca entry](entries/culture/nazca-geoglyphs/README.md) shows a finished one.
+4. Open a pull request.
 
 ## Fields
 
-Use the field where people benefited most, and put the entry in one field only.
+Use the field where people were affected most, and put the entry in one field only.
 
 | Folder | Covers |
 | --- | --- |
@@ -42,20 +56,48 @@ If nothing fits, suggest a new field in your pull request.
 | Line | What to write |
 | --- | --- |
 | `title` | What AI did, in one plain sentence. Put it in quotes if it contains a colon. |
+| `kind` | `achievement` or `detriment` |
+| `effect` | `direct` if people's lives changed, such as fewer deaths. `indirect` if people got a better tool, service or discovery, or a worse one. Don't claim later effects on lives unless a source measured them. |
 | `field` | The folder name |
 | `date` | When it happened or was published, as `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Say which in the text if it isn't obvious. |
 | `evidence` | `strong`, `moderate` or `early` |
 | `last_checked` | The day you last opened every source, as `YYYY-MM-DD` |
 
-Evidence levels describe how well the benefit is shown, not how important it is:
+Evidence levels describe how well the benefit or harm is shown, not how important it is:
 
 - **strong**: measured in real use by a randomized trial, or confirmed by at least two independent groups
 - **moderate**: measured in real use, but by one study or only by the people who built or ran it
-- **early**: works in tests, or is in use without a measured benefit
+- **early**: in real use, but the effect has been measured only in tests or not directly
 
-## Rules
+## Sources
 
-- Give a numbered source for every figure and factual claim, and open each source yourself. Include at least one primary source. If you could read only an abstract or a preprint, say so after that source.
+- Give a numbered source for every figure and factual claim, and open each source yourself.
+- Include at least one primary source, such as a paper, trial, official report or dataset.
+- Back each main claim with two or more sources wherever they exist, ideally including one from people who didn't build, sell or fund the system. News that repeats a study's numbers does not confirm them.
+- If a claim rests on one source, say so beside it.
+- If you could read only an abstract or a preprint, say so after that source.
+
+## Numbers and charts
+
+Each CSV holds the numbers for one claim, one row per value. The chart gets the same name, so `discovery-rate.csv` becomes `discovery-rate.svg`.
+
+| Column | What to write |
+| --- | --- |
+| `measure` | What was measured, the same on every row. It becomes the chart's title, so add "(lower is better)" where a smaller number is the good result. |
+| `group` | What the value belongs to, such as `With AI` or `Without AI`. For change over time, use a four-digit year. |
+| `value` | A plain number, zero or more, with no commas or symbols |
+| `unit` | Such as `percent` or `hours`, the same on every row |
+| `source` | The link where the number appears. If several sources give it, list them all with spaces between. |
+| `note` | Anything a reader should know about the number. It can be empty. |
+
+Put quotes around any text that contains a comma.
+
+If every group is a year, the chart is a line. Otherwise it is a bar chart. Run the script again whenever a CSV changes. A single number with nothing to compare it with belongs in the text, not in a CSV.
+
+Use only numbers from your sources. Don't estimate missing years to fill in a line.
+
+## Other rules
+
 - Leave out a claim you can't source. If you include your own inference, mark it *Unconfirmed* and say why.
 - Include at least one caveat, and credit the people involved as well as the AI.
 - Write in your own words. Entries are published under [CC BY 4.0](LICENSE-CONTENT), so don't paste in text from sources.
