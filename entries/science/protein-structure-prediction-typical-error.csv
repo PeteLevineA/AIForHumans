@@ -1,3 +1,0 @@
-measure,group,value,unit,source,note
-Median backbone error in CASP14,AlphaFold,0.96,angstrom,https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/,Lower is better
-Median backbone error in CASP14,Next best method,2.8,angstrom,https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/,Lower is better

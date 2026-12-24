@@ -1,0 +1,5 @@
+measure,group,value,unit,source,note
+New diagnoses of a weak heart pump within 90 days,"All patients, with AI",2.1,percent,https://www.nature.com/articles/s41591-021-01335-4,Odds ratio 1.32 (95% CI 1.01-1.61)
+New diagnoses of a weak heart pump within 90 days,"All patients, usual care",1.6,percent,https://www.nature.com/articles/s41591-021-01335-4,
+New diagnoses of a weak heart pump within 90 days,"Patients flagged by AI, with AI",19.5,percent,https://www.nature.com/articles/s41591-021-01335-4,Odds ratio 1.43 (95% CI 1.08-1.91)
+New diagnoses of a weak heart pump within 90 days,"Patients flagged by AI, usual care",14.5,percent,https://www.nature.com/articles/s41591-021-01335-4,
