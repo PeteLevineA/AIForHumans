@@ -15,7 +15,7 @@ entries/
       ...
 ```
 
-The [README](README.md) says what belongs in the record.
+Before you start, check that the case passes [the five questions in the README](README.md#does-it-belong-here). If it doesn't, don't write the entry. If it came close, add it to [Considered and left out](entries/README.md#considered-and-left-out) with the reason.
 
 1. Copy the template folder, creating the field's folder if it doesn't exist yet:
 
@@ -31,7 +31,8 @@ The [README](README.md) says what belongs in the record.
    ```
 
 3. Fill in every section of the entry's `README.md` and delete the comments. [The Nazca entry](entries/culture/nazca-geoglyphs/README.md) shows a finished one.
-4. Open a pull request.
+4. Add the entry to [the index](entries/README.md).
+5. Open a pull request.
 
 ## Fields
 
@@ -75,6 +76,7 @@ Evidence levels describe how well the benefit or harm is shown, not how importan
 - Include at least one primary source, such as a paper, trial, official report or dataset.
 - Back each main claim with two or more sources wherever they exist, ideally including one from people who didn't build, sell or fund the system. News that repeats a study's numbers does not confirm them.
 - If a claim rests on one source, say so beside it.
+- If a result was measured only by the people who built or sell the system, say so.
 - If you could read only an abstract or a preprint, say so after that source.
 
 ## Numbers and charts
@@ -99,5 +101,6 @@ Use only numbers from your sources. Don't estimate missing years to fill in a li
 ## Other rules
 
 - Leave out a claim you can't source. If you include your own inference, mark it *Unconfirmed* and say why.
-- Include at least one caveat, and credit the people involved as well as the AI.
+- Include at least one caveat, and say what people did as well as what the AI did.
+- If experts disagree or a claim falls apart, follow [Caveats and disputed claims](README.md#caveats-and-disputed-claims).
 - Write in your own words. Entries are published under [CC BY 4.0](LICENSE-CONTENT), so don't paste in text from sources.

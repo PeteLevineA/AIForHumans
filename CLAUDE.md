@@ -13,7 +13,9 @@ The README says what belongs in the record. Read it before you decide whether so
 ## Before you write an entry
 
 - Check `entries/` for one that already covers it, and update that one instead.
+- Check the case against the five questions in the README. If any answer is no, don't write the entry. Tell the user which one failed.
 - Find the primary source first. If you can't find one, don't write the entry. Tell the user what is missing.
+- Record who took each measurement, who paid for it, and what the result was compared with.
 - Then look for independent sources: replications, reviews, official statistics, and critics as well as supporters. If you find none, say so in the entry's caveats.
 
 ## Achievements and detriments
@@ -31,4 +33,5 @@ Hold both to the same standard. Don't soften a detriment or inflate an achieveme
 1. Reopen every source and compare each number in the text and the CSV files with it.
 2. Run `python3 tools/make_charts.py` and fix anything it reports.
 3. Look at each chart and check that it supports the claim above it.
-4. In the pull request, list any claim that rests on one source and anything you couldn't confirm.
+4. Check that `kind`, `effect` and `evidence` match the definitions, and that the entry is in `entries/README.md`.
+5. In the pull request, list any claim that rests on one source and anything you couldn't confirm.
