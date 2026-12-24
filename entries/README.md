@@ -1,8 +1,6 @@
 # Entries
 
-Each file records one case where AI has already produced a measured result for people. **The format is provisional**: no entry template had been agreed when these were written.
-
-Every entry separates what was measured from what is only hoped for, and names what the evidence does not show.
+Each file records one case where AI has already produced a measured result for people. Files follow the [entry template](TEMPLATE.md). The CSV beside each entry holds its key numbers.
 
 | Entry | Date | Who benefited | Strength of evidence |
 | --- | --- | --- | --- |
