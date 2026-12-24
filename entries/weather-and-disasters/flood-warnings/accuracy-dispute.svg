@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 234" width="640" height="234" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Accuracy score for five-year floods, 0 to 1 (F1, higher is better)</title>
+<rect width="640" height="234" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Accuracy score for five-year floods, 0 to 1 (F1, higher is</text>
+<text x="24.0" y="56.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">better)</text>
+<text x="24.0" y="78.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Score (median)</text>
+<text x="24.0" y="106.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Timing within two days (Google's method)</text>
+<path d="M24 114h478.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="514.0" y="129.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.42</text>
+<text x="24.0" y="162.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Timing on the same day (stricter)</text>
+<path d="M24 170h225.5q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="261.5" y="185.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0.2</text>
+<text x="24.0" y="216.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Source: harvest.usask.ca</text>
+</svg>

@@ -1,0 +1,3 @@
+measure,group,value,unit,source,note
+Time to reach the treatment room after a heart attack (lower is better),With AI-read ECG,43.3,minutes,https://www.acc.org/latest-in-cardiology/articles/2023/11/08/20/14/mon-11am-combo-ai-aha-2023,
+Time to reach the treatment room after a heart attack (lower is better),Without AI,52.3,minutes,https://www.acc.org/latest-in-cardiology/articles/2023/11/08/20/14/mon-11am-combo-ai-aha-2023,

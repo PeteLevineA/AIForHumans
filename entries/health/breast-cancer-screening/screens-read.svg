@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Screen readings by radiologists (lower is less work)</title>
+<rect width="640" height="210" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Screen readings by radiologists (lower is less work)</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Readings</text>
+<text x="24.0" y="82.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">With AI</text>
+<path d="M24 90h264.4q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="300.4" y="105.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">46,345</text>
+<text x="24.0" y="138.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Standard</text>
+<path d="M24 146h478.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="514.0" y="161.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">83,231</text>
+<text x="24.0" y="192.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Source: eurekalert.org</text>
+</svg>
