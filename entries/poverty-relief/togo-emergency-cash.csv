@@ -1,0 +1,6 @@
+measure,group,value,unit,source,note
+Poorest people missed,Phone data with machine learning,53,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719,Simulated on 2020 phone survey
+Poorest people missed,Best possible choice of occupations,59,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719,Simulated on 2020 phone survey
+Poorest people missed,By prefecture,61,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719,Simulated on 2020 phone survey
+Poorest people missed,By canton,67,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719,Simulated on 2020 phone survey
+Poorest people missed,Occupation as first used,78,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719,Simulated on 2020 phone survey
