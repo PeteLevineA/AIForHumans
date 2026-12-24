@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+Weak heart pump found in pregnant or recently pregnant women,AI with ECG,3.4,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/,20 of 587; not significant (P = 0.125)
+Weak heart pump found in pregnant or recently pregnant women,AI with digital stethoscope,4.1,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/,24 of 587; significant (P = 0.032)
+Weak heart pump found in pregnant or recently pregnant women,Usual care,2.0,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/,12 of 608

@@ -9,11 +9,11 @@ Each file records one case where AI has already produced a measured result for p
 | [Diabetic eye exams for young people](health/diabetic-eye-exams/README.md) | 2024 | Young people with diabetes in Baltimore | Small randomized trial, access to care |
 | [Tutoring support](education/tutoring-support/README.md) | 2024 | US school students | Randomized trial, short-term learning (preprint) |
 | [Emergency cash in Togo](poverty-relief/togo-emergency-cash/README.md) | 2020–2022 | People in Togo's poorest cantons | Real program; targeting measured by simulation |
-| [Speech restored by a brain implant](accessibility/speech-neuroprosthesis/README.md) | 2023–2024 | One man with ALS | Single-participant study |
-| [Tuberculosis screening](health/tuberculosis-screening/README.md) | 2021–2025 | People screened for tuberculosis | Accuracy studies, WHO recommendation and one non-randomized field study |
-| [Flood warnings](weather-and-disasters/flood-warnings/README.md) | 2022–2024 | People in flood-prone areas | Accuracy study; early field trial of outreach |
-| [Weather forecasting](weather-and-disasters/weather-forecasting/README.md) | 2025 | National weather services and their users | Measured forecast accuracy |
-| [Protein structure prediction](science/protein-structure-prediction/README.md) | 2020–2024 | Researchers | Blind accuracy test and wide use |
+| [Speech restored by a brain implant](accessibility/speech-neuroprosthesis/README.md) | 2023–2026 | One man with ALS | Two studies of the same man |
+| [Tuberculosis screening](health/tuberculosis-screening/README.md) | 2021–2025 | People screened for tuberculosis | Accuracy studies, a WHO recommendation, and field studies in India and Malawi |
+| [Flood warnings](weather-and-disasters/flood-warnings/README.md) | 2022–2024 | People in flood-prone areas | Forecast accuracy, which is disputed; early field trial of outreach |
+| [Weather forecasting](weather-and-disasters/weather-forecasting/README.md) | 2025 | National weather services and their users | Measured forecast accuracy, weaker for record extremes |
+| [Protein structure prediction](science/protein-structure-prediction/README.md) | 2020–2024 | Researchers | Blind accuracy test, independent checks and wide use |
 
 ## How the sources were read
 

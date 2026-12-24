@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+Typical wait before tuberculosis treatment (lower is better),Usual care,11,days (median),https://pmc.ncbi.nlm.nih.gov/articles/PMC8459969,
+Typical wait before tuberculosis treatment (lower is better),HIV screening only,6,days (median),https://pmc.ncbi.nlm.nih.gov/articles/PMC8459969,
+Typical wait before tuberculosis treatment (lower is better),HIV screening plus AI-read X-ray,1,days (median),https://pmc.ncbi.nlm.nih.gov/articles/PMC8459969,

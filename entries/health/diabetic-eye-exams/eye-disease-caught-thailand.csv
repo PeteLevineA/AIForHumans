@@ -1,0 +1,3 @@
+measure,group,value,unit,source,note
+Sight-threatening eye disease correctly caught (sensitivity),AI,91.4,percent,https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study,Specificity 95.4%
+Sight-threatening eye disease correctly caught (sensitivity),Retina specialists,84.8,percent,https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study,Specificity 95.5%

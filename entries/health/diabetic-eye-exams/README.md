@@ -36,6 +36,22 @@ This study followed about 17,600 adults a year in the Johns Hopkins health syste
 
 Source: [2] only. Data: [yearly-exams-over-time.csv](yearly-exams-over-time.csv)
 
+### In Rwanda, more people followed up when AI gave the result on the spot
+
+![People with eye disease who went to a specialist within 30 days](follow-up-visits-rwanda.svg)
+
+This randomized trial used a different AI tool at four clinics, with 275 people whose images showed eye disease (P = 0.048) [3].
+
+Source: [3] only. Data: [follow-up-visits-rwanda.csv](follow-up-visits-rwanda.csv)
+
+### In Thailand, AI caught as much sight-threatening disease as specialists, or more
+
+![Sight-threatening eye disease correctly caught (sensitivity)](eye-disease-caught-thailand.svg)
+
+A third AI system was tested in real time on 7,651 patients in the national screening program [4]. In the US approval study of IDx-DR, with 819 patients analyzed, sensitivity was 87.2% and specificity 90.7% [5].
+
+Sources: [4], [5], on different systems. Data: [eye-disease-caught-thailand.csv](eye-disease-caught-thailand.csv)
+
 ## Caveats
 
 - **Not proven:** That it saved anyone's sight. The trial did not measure vision.
@@ -44,8 +60,13 @@ Source: [2] only. Data: [yearly-exams-over-time.csv](yearly-exams-over-time.csv)
 - The paper also compares follow-up visits (64% and 22%), but the groups differ: the first figure covers only the 25 people with an abnormal AI result [1].
 - One author is an investor, director and consultant at the system's maker, which provided the AI readings free [1].
 - The adult study was not randomized, was run in the same health system, and shares an author with ties to the system's maker [2].
+- The Rwanda, Thailand and US approval studies were all run or funded by the makers of the AI they tested [3][4][5].
+- In Rwanda, nearly half of those told by AI still did not see a specialist within 30 days [3].
 
 ## Sources
 
 1. Wolf, R. M., et al. "Autonomous artificial intelligence increases screening and follow-up for diabetic retinopathy in youth: the ACCESS randomized control trial." *Nature Communications* 15, 421, 11 January 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/ (primary)
 2. Huang, J. J., et al. "Autonomous artificial intelligence for diabetic eye disease increases access and health equity in underserved populations." *npj Digital Medicine* 7, 196, 22 July 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11263546/ (primary)
+3. Mathenge, W., et al. "Impact of Artificial Intelligence Assessment of Diabetic Retinopathy on Referral Service Uptake in a Low-Resource Setting: The RAIDERS Randomized Trial." *Ophthalmology Science* 2(4), 100168, 30 April 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9754978 (primary)
+4. Ruamviboonsuk, P., et al. "Real-time diabetic retinopathy screening by deep learning in a multisite national screening programme: a prospective interventional cohort study." *The Lancet Digital Health*, April 2022. https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study (primary). Only the abstract was read.
+5. "Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices." *npj Digital Medicine*, 28 August 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC6550188/ (primary)

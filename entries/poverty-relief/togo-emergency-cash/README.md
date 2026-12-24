@@ -42,6 +42,14 @@ A randomized trial found that payments improved food security, mental health and
 
 Sources: [2], [3], both from the same research group.
 
+### In Bangladesh, a household survey found the poorest people much better than phone data did
+
+![Poor households correctly identified in Bangladesh](poor-households-found-bangladesh.svg)
+
+This later study by an overlapping team tested the methods on 4,820 households with phone records. It concluded that phone data is less accurate but can be the better value in large programs, because it costs almost nothing extra per household [5].
+
+Source: [5] only. Data: [poor-households-found-bangladesh.csv](poor-households-found-bangladesh.csv)
+
 ## Caveats
 
 - **Not proven:** That AI caused the gains in wellbeing. Those came from the cash. The targeting study did not measure recipients' lives [1].
@@ -51,6 +59,8 @@ Sources: [2], [3], both from the same research group.
 - People without a phone risk being left out, and use of phone records raises privacy concerns [1].
 - Accuracy falls as the model ages [1].
 - In Afghanistan, the method did no better than chance once households without phone data were counted [4].
+- **A survey is more accurate where there is time and money for one.** Togo turned to phone data because it had no usable register and needed to act quickly [1][5].
+- No evaluation by a fully separate team was found. The studies of this method share authors [1][4][5].
 
 ## Sources
 
@@ -58,3 +68,4 @@ Sources: [2], [3], both from the same research group.
 2. J-PAL. "Using machine learning and mobile phone data to improve the speed and cost-effectiveness of social protection." https://www.povertyactionlab.org/case-study/using-machine-learning-and-mobile-phone-data-improve-speed-and-cost-effectiveness-social?lang=en (case study)
 3. Aiken, E., et al. "Estimating Impact with Surveys versus Digital Traces: Evidence from Randomized Cash Transfers in Togo." NBER working paper 31751. https://nber.org/papers/w31751 (primary). Only the abstract was read.
 4. Aiken, E., et al. "Program Targeting with Machine Learning and Mobile Phone Data: Evidence from an Anti-Poverty Intervention in Afghanistan." arXiv, June 2022. https://arxiv.org/pdf/2206.11400 (primary). This is a preprint.
+5. Aiken, E., Ashraf, A., Blumenstock, J. E., Guiteras, R. P., and Mobarak, A. M. "Scalable Targeting of Social Protection: When Do Algorithms Out-Perform Surveys and Community Knowledge?" Working paper, June 2025. https://www.jblumenstock.com/files/papers/jblumenstock_targeting_BD.pdf (primary, overlapping team)

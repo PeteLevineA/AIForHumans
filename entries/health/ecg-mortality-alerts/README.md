@@ -36,6 +36,22 @@ A separate team ran a randomized trial with 22,641 primary care patients. New di
 
 Source: [4] only. Data: [new-diagnoses-us.csv](new-diagnoses-us.csv)
 
+### Heart attack patients in Taiwan reached the treatment room about nine minutes sooner
+
+![Time to reach the treatment room after a heart attack (lower is better)](time-to-heart-attack-treatment.svg)
+
+The ARISE trial, with about 43,000 patients, paired AI with ECG testing to spot heart attacks [5]. A later review describes it as randomized [7].
+
+Sources: [5], a conference report, and [7]. Data: [time-to-heart-attack-treatment.csv](time-to-heart-attack-treatment.csv)
+
+### In Nigeria, AI with a stethoscope found more weak hearts, but AI with a standard ECG did not clearly do so
+
+![Weak heart pump found in pregnant or recently pregnant women](heart-weakness-nigeria.svg)
+
+A randomized trial in six hospitals covered 1,195 women [6]. The stethoscope result was significant. The standard ECG result was not.
+
+Source: [6] only. Data: [heart-weakness-nigeria.csv](heart-weakness-nigeria.csv)
+
 ## Caveats
 
 - **Not proven:** Why. Flagged patients received more intensive care [1], and an outside expert noted that closer attention may explain the benefit [3]. The result still needs repeating elsewhere.
@@ -43,6 +59,7 @@ Source: [4] only. Data: [new-diagnoses-us.csv](new-diagnoses-us.csv)
 - One country, 90 days of follow-up. Deaths outside the hospital may have been missed [2].
 - The institution licensed the algorithm to a company, and several authors may benefit financially [1].
 - The US trial measured diagnoses, not deaths, so it supports the usefulness of AI-read ECGs but does not confirm the mortality result. Its algorithm was also licensed to a company [4].
+- No second trial has been found that confirms the fall in deaths. A 2025 review says there are very few examples of AI-read ECGs directly improving outcomes [7].
 
 ## Sources
 
@@ -50,3 +67,6 @@ Source: [4] only. Data: [new-diagnoses-us.csv](new-diagnoses-us.csv)
 2. Hsieh, P.-H., et al. "Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial." *npj Digital Medicine* 8, 348, 11 June 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136 (primary)
 3. American Heart Association. "Can EKGs read by AI save lives? It's possible, researchers say." 6 November 2023. https://heart.org/en/news/2023/11/06/can-ekgs-read-by-ai-save-lives-its-possible-researchers-say (news, before publication)
 4. Yao, X., et al. "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial." *Nature Medicine* 27, 815–819, 2021. https://www.nature.com/articles/s41591-021-01335-4 (primary)
+5. American College of Cardiology. "New Studies Showcase Potential For AI at the Bedside." November 2023. https://www.acc.org/latest-in-cardiology/articles/2023/11/08/20/14/mon-11am-combo-ai-aha-2023 (news). The trial's own paper was not opened.
+6. Adedinsewo, D. A., et al. "Artificial intelligence guided screening for cardiomyopathies in an obstetric population: a pragmatic randomized clinical trial." *Nature Medicine*, 2 September 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/ (primary). Several authors have ties to companies that sell such tools.
+7. "Artificial Intelligence-Enabled Electrocardiography in Practice: A State-of-the-Art Review." *Korean Circulation Journal*. https://e-kcj.org/DOIx.php?id=10.4070%2Fkcj.2025.0486 (independent)

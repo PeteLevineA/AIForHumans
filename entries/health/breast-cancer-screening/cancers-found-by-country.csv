@@ -1,0 +1,9 @@
+measure,group,value,unit,source,note
+Cancers found at screening,"Sweden, with AI",6.4,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC13059960/,Randomized trial
+Cancers found at screening,"Sweden, without AI",5.0,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC13059960/,Randomized trial
+Cancers found at screening,"Germany, with AI",6.7,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Not randomized
+Cancers found at screening,"Germany, without AI",5.7,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Not randomized
+Cancers found at screening,"Denmark, with AI",8.2,per 1000 women,https://www.eurekalert.org/news-releases/1046119,Before and after comparison; source gives 0.82%
+Cancers found at screening,"Denmark, without AI",7.0,per 1000 women,https://www.eurekalert.org/news-releases/1046119,Before and after comparison; source gives 0.70%
+Cancers found at screening,"South Korea, with AI",5.7,per 1000 women,https://ideas.repec.org/a/nat/natcom/v16y2025i1d10.1038_s41467-025-57469-3.html,Same exams read with and without AI
+Cancers found at screening,"South Korea, without AI",5.01,per 1000 women,https://ideas.repec.org/a/nat/natcom/v16y2025i1d10.1038_s41467-025-57469-3.html,

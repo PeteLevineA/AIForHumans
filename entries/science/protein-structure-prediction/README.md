@@ -44,6 +44,20 @@ The database opened in July 2021 with over 360,000 predictions and passed 214 mi
 
 Sources: [2], [5], both from the database's host. Data: [database-growth.csv](database-growth.csv)
 
+### Independent scientists found predictions useful but less exact than lab structures
+
+![Match with lab measurements, 0 to 1 (higher is better)](match-with-lab-data.svg)
+
+They compared predictions with lab measurements for 102 structures. Even where AlphaFold was most confident, about 10% of positions were off by more than 2 Å [6].
+
+Source: [6] only. Data: [match-with-lab-data.csv](match-with-lab-data.csv)
+
+### Research on little-studied proteins grew after the predictions were released
+
+Two university economists compared proteins whose shape was already known with those whose shape was not. Papers on the second group rose 16–25% more. They found no clear rise in early drug-testing work, and no fall in lab experiments [7].
+
+Source: [7] only.
+
 ## Caveats
 
 - **Not proven:** Better health for patients. The malaria study was laboratory work and did not test a vaccine in people [3].
@@ -51,6 +65,7 @@ Sources: [2], [5], both from the database's host. Data: [database-growth.csv](da
 - Predictions guide experiments and do not replace them.
 - User counts show reach, not benefit. They come from EMBL, which hosts the database.
 - The review that reports the 215-structure test was written by AlphaFold's makers, although another group ran the test. It also shows that predictions match lab data less closely than structures solved in the lab [4].
+- **No measured effect on new medicines yet.** The economists' estimates for drug research are noisy and miss private company work [7].
 
 ## Sources
 
@@ -59,3 +74,5 @@ Sources: [2], [5], both from the database's host. Data: [database-growth.csv](da
 3. "Structure of the malaria vaccine candidate Pfs48/45 and its recognition by transmission blocking antibodies." *Nature Communications*, 24 September 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9509318 (primary)
 4. Kovalevskiy, O., Mateos-Garcia, J., and Tunyasuvunakool, K. "AlphaFold two years on: validation and impact." arXiv, March 2024. https://arxiv.org/pdf/2403.02124 (review by the developer). This is a preprint.
 5. Varadi, M., et al. "AlphaFold Protein Structure Database in 2024." *Nucleic Acids Research* 52(D1), 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/ (primary)
+6. Terwilliger, T. C., et al. "AlphaFold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination." *Nature Methods* 21, 110–116, 30 November 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10776388/ (independent)
+7. Hill, R. R., and Stein, C. "How Artificial Intelligence Shapes Science: Evidence from AlphaFold." NBER working paper 35143, April 2026. https://www.nber.org/system/files/working_papers/w35143/w35143.pdf (independent). Not peer reviewed, and its funding statement could not be read.

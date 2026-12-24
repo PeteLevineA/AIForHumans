@@ -1,0 +1,5 @@
+measure,group,value,unit,source,note
+Average error in hurricane position five days ahead (lower is better),Google DeepMind (AI),173.1,nautical miles,https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf,"59 forecasts, Atlantic 2025"
+Average error in hurricane position five days ahead (lower is better),US official forecast,168.5,nautical miles,https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf,
+Average error in hurricane position five days ahead (lower is better),European physics-based model,174.5,nautical miles,https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf,
+Average error in hurricane position five days ahead (lower is better),US physics-based model,362.3,nautical miles,https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf,

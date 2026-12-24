@@ -36,19 +36,21 @@ There were 82 such cancers among 53,043 women with AI and 93 among 52,872 withou
 
 Sources: [1], [2], both from the same trial. Data: [interval-cancers.csv](interval-cancers.csv)
 
-### In everyday use in Germany, radiologists using AI found more cancers
+### Four countries found more cancers when radiologists used AI
 
-![Cancers found at screening in Germany](cancers-found-germany.svg)
+![Cancers found at screening](cancers-found-by-country.svg)
 
-This study covered about 460,000 women across the national program and was not randomized. The rate of women called back for more tests was not significantly different (37.4 and 38.3 per 1,000) [4].
+Sweden's figures come from the randomized trial [5]. Germany compared about 460,000 women across its national program [4], Denmark compared the periods before and after AI was introduced [6], and South Korea compared readings with and without AI for 24,543 women [7]. Women called back for more tests did not increase in Germany (37.4 and 38.3 per 1,000) [4], and fell by about a fifth in Denmark [6].
 
-Source: [4] only. Data: [cancers-found-germany.csv](cancers-found-germany.csv)
+Sources: [4], [5], [6], [7]. Data: [cancers-found-by-country.csv](cancers-found-by-country.csv)
 
-### Radiologists spent less time reading screens
+### Radiologists had 44% fewer screens to read
 
-Screen-reading workload fell by 44%, as reported earlier in the Swedish trial [3].
+![Screen readings by radiologists (lower is less work)](screens-read.svg)
 
-Source: [3] only.
+This was measured partway through the Swedish trial [3][8]. In Denmark, the workload fell by about a third [6].
+
+Sources: [3], [6], [8]. Data: [screens-read.csv](screens-read.csv)
 
 ## Caveats
 
@@ -58,6 +60,9 @@ Source: [3] only.
 - Fewer large and aggressive interval cancers were reported, but the authors treat that as descriptive [1].
 - The lead author has advisory and speaking ties to companies and co-founded a health company [2].
 - The German study was not randomized. Its AI supplier funded it and took part in the work, and finding more very early cancers may include some that would never have caused harm [4].
+- **Not every review agrees that AI finds more cancers.** An independent pooling of 13 studies and about 1.03 million screens found no overall difference in cancers detected (relative risk 1.01, 95% CI 0.96–1.07), although using AI to sort screens cut call-backs and reading work. Most of those studies were simulations on past exams [9].
+- Finding more cancers can include some that would never have caused harm. Reviewers say this still needs to be measured [5].
+- The Danish and South Korean studies were not randomized trials [6][7].
 
 ## Sources
 
@@ -65,3 +70,8 @@ Source: [3] only.
 2. The Lancet. News release for the MASAI trial. EurekAlert, January 2026. https://www.eurekalert.org/news-releases/1114399 (news release)
 3. Lund University. "AI support in breast cancer screening: fewer missed cancer cases." 2026. https://www.lunduniversity.lu.se/article/ai-support-breast-cancer-screening-fewer-missed-cancer-cases (news release)
 4. Eisemann, N., et al. "Nationwide real-world implementation of AI for cancer detection in population-based mammography screening." *Nature Medicine*, 7 January 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/ (primary)
+5. Jassim, G., et al. "Performance of artificial intelligence in breast cancer screening programmes: a systematic review." *BMJ Open* 15(12), e111360, 31 December 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC13059960/ (independent)
+6. Radiological Society of North America. News release on a study by Lauritzen, A., et al. in *Radiology*, 4 June 2024. https://www.eurekalert.org/news-releases/1046119 (independent of the Swedish trial, news release)
+7. Chang, Y.-W., et al. AI-STREAM study. *Nature Communications* 16, 2025. https://ideas.repec.org/a/nat/natcom/v16y2025i1d10.1038_s41467-025-57469-3.html (primary). Only part of the abstract was read.
+8. The Lancet Oncology. News release on the first results of the MASAI trial, 2023. https://www.eurekalert.org/news-releases/997332 (news release)
+9. Sossavi, E., Roy, C., and Molière, S. "Artificial intelligence in breast cancer screening: A systematic review and meta-analysis of integration strategies." *European Journal of Radiology Open* 16, 100727, 10 January 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC12818982/ (independent)

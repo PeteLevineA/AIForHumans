@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+People without tuberculosis correctly cleared (specificity),CAD4TB,56.9,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC9049274,With settings that catch 90% of cases
+People without tuberculosis correctly cleared (specificity),Lunit,54.1,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC9049274,With settings that catch 90% of cases
+People without tuberculosis correctly cleared (specificity),qXR,60.5,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC9049274,With settings that catch 90% of cases
