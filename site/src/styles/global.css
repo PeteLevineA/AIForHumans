@@ -4,7 +4,7 @@
   --soft: #5f5a55;
   --line: #dcd8d3;
   --paper: #ffffff;
-  --alarm: #ff5a36;
+  --harm: #ff1dce;
   --ground: #d9d6d2;
   --on: var(--ink);
   --on-soft: rgb(21 18 15 / .74);
@@ -24,8 +24,9 @@
 [data-field='accessibility'] { --ground: #58d6d6; }
 [data-field='education'] { --ground: #ffe04a; }
 [data-field='culture'] { --ground: #ffbd3d; }
-[data-field='work'] { --ground: #f3a6d6; }
-[data-harm] { --ground: var(--ink); --on: #ffffff; --on-soft: rgb(255 255 255 / .76); --bar: var(--alarm); }
+[data-field='work'] { --ground: #d3c295; }
+/* Harms are hot magenta in every field. The softer text is darker here to stay readable on it. */
+[data-harm] { --ground: var(--harm); --on: var(--ink); --on-soft: rgb(21 18 15 / .9); --bar: var(--ink); }
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; background: var(--ink); }
@@ -64,7 +65,7 @@ a:hover { text-decoration-thickness: 2px; }
 .block { display: flex; flex-basis: 0; gap: 1px; align-items: flex-end; }
 .tower[data-harm] .block { align-items: flex-start; }
 .pin { flex: 1 1 0; height: calc(var(--h) * 100%); background: var(--ground); border-radius: 3px 3px 0 0; transform-origin: bottom; }
-.tower[data-harm] .pin { background: var(--alarm); border-radius: 0 0 3px 3px; transform-origin: top; }
+.tower[data-harm] .pin { background: var(--harm); border-radius: 0 0 3px 3px; transform-origin: top; }
 .pin.on { background: var(--ink) !important; }
 .readout { display: grid; padding: 16px var(--gutter) 22px; min-height: 5.6em; color: var(--soft); font-size: 15px; }
 .readout > * { grid-area: 1 / 1; transition: opacity .2s; }
@@ -224,7 +225,7 @@ select:hover, input[type='search']:hover { border-color: var(--ink); }
 .ledger [hidden], .ledger[hidden] { display: none; }
 .spark { display: flex; align-items: flex-end; gap: 2px; height: 42px; }
 .spark i { flex: 1; height: calc(var(--h) * 100%); background: var(--ink); border-radius: 2px 2px 0 0; transform-origin: bottom; }
-[data-harm] .spark i { background: var(--alarm); }
+[data-harm] .spark i { background: var(--harm); }
 .levels-title { font-size: 26px; }
 .levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-block: 18px 50px; }
 .levels > div { background: #ffe04a; border-radius: 22px; padding: 24px; }
