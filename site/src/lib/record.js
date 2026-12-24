@@ -105,6 +105,9 @@ export function number(value) {
   return value.toLocaleString('en-US', { maximumFractionDigits: 10 });
 }
 
+/** Notes in the CSV files often write 71825 to avoid quoting. Show it as 71,825. */
+const withCommas = (note) => note.replace(/(?<![\d.,])\d{5,}(?![\d,])/g, (n) => Number(n).toLocaleString('en-US'));
+
 function chart(path, slug, name) {
   const raw = parseCsv(read(path));
   if (raw.length < 2) throw new Error(`${path}: a chart needs at least two rows`);
@@ -113,7 +116,7 @@ function chart(path, slug, name) {
   const rows = raw.map((r) => {
     const value = Number(r.value);
     if (!r.value.trim() || !Number.isFinite(value) || value < 0) throw new Error(`${path}: "${r.value}" is not a number of zero or more`);
-    return { group: r.group, value, label: number(value) + suffix, note: r.note, sources: r.source.split(/\s+/).filter(Boolean) };
+    return { group: r.group, value, label: number(value) + suffix, note: withCommas(r.note), sources: r.source.split(/\s+/).filter(Boolean) };
   });
   const max = Math.max(...rows.map((r) => r.value)) || 1;
   rows.forEach((r) => (r.share = r.value / max));
@@ -218,6 +221,7 @@ function parseEntry(field, name) {
   const happened = needed('What happened');
   const who = find((h) => /^Who /.test(h));
   const charts = claims.filter((c) => c.chart).map((c) => c.chart);
+  if (meta.lead_chart && !charts.some((c) => c.name === meta.lead_chart)) throw new Error(`${path}: lead_chart names ${meta.lead_chart}, which no claim links to`);
   return {
     ...meta,
     field, name, slug,
@@ -254,8 +258,13 @@ export function dataFiles() {
       .map((file) => ({ field: e.field, slug: e.name, file, body: read(`entries/${e.slug}/${file}`) })));
 }
 
-/** The chart that stands for an entry in the list and in its preview image. */
-export const leadChart = (entry) => entry.charts.find((c) => c.rows.length <= 4) ?? entry.charts[0];
+/**
+ * The chart that stands for an entry in the list and in its preview image: the
+ * first one, or the one the entry names as `lead_chart`. It is never swapped for
+ * a shorter one, because a later chart can be about a different place or study.
+ */
+export const leadChart = (entry) => entry.charts.find((c) => c.name === entry.lead_chart) ?? entry.charts[0];
+export const LEAD_ROWS = 5; // The most rows that fit in the list and the image.
 
 /** The order of the home page's chart of every number: by field, then date. */
 export const skylineOrder = (all) => [...all].sort((a, b) => a.field.localeCompare(b.field) || a.harm - b.harm || a.date.localeCompare(b.date));
