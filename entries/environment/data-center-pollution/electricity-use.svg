@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 354" width="640" height="354" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Electricity used by US data centers</title>
+<rect width="640" height="354" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Electricity used by US data centers</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Terawatt-hours per year</text>
+<path d="M96 288.0H616" stroke="#c2c2c2"/>
+<text x="86.0" y="292.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<path d="M96 239.0H616" stroke="#e7e7e7"/>
+<text x="86.0" y="243.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50</text>
+<path d="M96 190.0H616" stroke="#e7e7e7"/>
+<text x="86.0" y="194.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<path d="M96 141.0H616" stroke="#e7e7e7"/>
+<text x="86.0" y="145.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">150</text>
+<path d="M96 92.0H616" stroke="#e7e7e7"/>
+<text x="86.0" y="96.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">200</text>
+<polyline points="112.0,213.5 498.7,115.5 576.0,99.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="112.0" cy="213.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="112.0" y="201.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">76</text>
+<text x="112.0" y="308.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2018</text>
+<circle cx="498.7" cy="115.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="502.7" y="103.5" font-size="14" fill="#191919" text-anchor="end" font-weight="600">176</text>
+<text x="498.7" y="308.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2023</text>
+<circle cx="576.0" cy="99.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="576.0" y="87.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">192</text>
+<text x="576.0" y="308.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2024</text>
+<text x="24.0" y="336.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Sources: eta-publications.lbl.gov, energy.gov</text>
+</svg>

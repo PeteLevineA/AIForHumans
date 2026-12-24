@@ -48,6 +48,7 @@ Use the field where people were affected most, and put the entry in one field on
 | `safety` | Transport, fraud and crime prevention |
 | `accessibility` | Tools for disabled people, translation |
 | `education` | Teaching and learning |
+| `work` | Jobs, pay and working conditions |
 | `culture` | History, languages, the arts |
 
 If nothing fits, suggest a new field in your pull request.

@@ -1,0 +1,3 @@
+measure,group,value,unit,source,note
+Carbon emissions from powering large US data centers (lower is better),"Earlier estimate, for 2018",10.5,million metric tons per year,https://arxiv.org/html/2606.05420v1,"Siddik and others (2021), as quoted in the preprint of the newer study; described there as total greenhouse emissions"
+Carbon emissions from powering large US data centers (lower is better),"New estimate, for May 2024 to April 2025",25.7,million metric tons per year,https://www.natureasia.com/en/info/press-releases/detail/9482 https://ph.ucla.edu/news-events/news/new-research-reveals-electricity-consumption-and-carbon-emissions-behind-americas,Range 21 to 31; covers 403 data centers
