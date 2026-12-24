@@ -40,7 +40,7 @@ Sources: [1], [2], both from the same trial. Data: [interval-cancers.csv](interv
 
 ![Cancers found at screening](cancers-found-by-country.svg)
 
-Sweden's figures come from the randomized trial [5]. Germany compared about 460,000 women across its national program [4], Denmark compared the periods before and after AI was introduced [6], and South Korea compared readings with and without AI for 24,543 women [7]. Women called back for more tests did not increase in Germany (37.4 and 38.3 per 1,000) [4], and fell by about a fifth in Denmark [6].
+Sweden's figures come from the randomized trial [5]. Germany compared about 460,000 women across its national program [4], Denmark compared the periods before and after AI was introduced [6], and South Korea compared readings with and without AI for 24,543 women [7]. After adjustment, call-backs for more tests did not rise in Germany (37.4 and 38.3 per 1,000) [4], and fell by about a fifth in Denmark [6].
 
 Sources: [4], [5], [6], [7]. Data: [cancers-found-by-country.csv](cancers-found-by-country.csv)
 
@@ -63,6 +63,7 @@ Sources: [3], [6], [8]. Data: [screens-read.csv](screens-read.csv)
 - **Not every review agrees that AI finds more cancers.** An independent pooling of 13 studies and about 1.03 million screens found no overall difference in cancers detected (relative risk 1.01, 95% CI 0.96–1.07), although using AI to sort screens cut call-backs and reading work. Most of those studies were simulations on past exams [9].
 - Finding more cancers can include some that would never have caused harm. Reviewers say this still needs to be measured [5].
 - The Danish and South Korean studies were not randomized trials [6][7].
+- The German figures are adjusted for differences between the groups. Before adjustment, the gap in cancers found was smaller (6.4 and 6.0 per 1,000), and more women were called back with AI (44.5 and 38.4 per 1,000) [4].
 
 ## Sources
 
