@@ -1,0 +1,5 @@
+measure,group,value,unit,source,note
+Students who passed the end-of-lesson check,"All students, with AI",66,percent,https://arxiv.org/html/2410.03017v1,
+Students who passed the end-of-lesson check,"All students, without AI",62,percent,https://arxiv.org/html/2410.03017v1,
+Students who passed the end-of-lesson check,"Students of lower-rated tutors, with AI",65,percent,https://arxiv.org/html/2410.03017v1,
+Students who passed the end-of-lesson check,"Students of lower-rated tutors, without AI",56,percent,https://arxiv.org/html/2410.03017v1,

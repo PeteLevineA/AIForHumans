@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322" width="640" height="322" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Students who passed the end-of-lesson check</title>
+<rect width="640" height="322" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Students who passed the end-of-lesson check</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Percent</text>
+<text x="24.0" y="82.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">All students, with AI</text>
+<path d="M24 90h478.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="514.0" y="105.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">66</text>
+<text x="24.0" y="138.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">All students, without AI</text>
+<path d="M24 146h448.8q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="484.8" y="161.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">62</text>
+<text x="24.0" y="194.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Students of lower-rated tutors, with AI</text>
+<path d="M24 202h470.7q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="506.7" y="217.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">65</text>
+<text x="24.0" y="250.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Students of lower-rated tutors, without AI</text>
+<path d="M24 258h405.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="441.0" y="273.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">56</text>
+<text x="24.0" y="304.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Source: arxiv.org</text>
+</svg>

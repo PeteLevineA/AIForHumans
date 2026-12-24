@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 546" width="640" height="546" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Cancers found at screening</title>
+<rect width="640" height="546" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Cancers found at screening</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Per 1000 women</text>
+<text x="24.0" y="82.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Sweden, with AI</text>
+<path d="M24 90h372.2q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="408.2" y="105.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">6.4</text>
+<text x="24.0" y="138.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Sweden, without AI</text>
+<path d="M24 146h289.9q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="325.9" y="161.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">5</text>
+<text x="24.0" y="194.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Germany, with AI</text>
+<path d="M24 202h389.8q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="425.8" y="217.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">6.7</text>
+<text x="24.0" y="250.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Germany, without AI</text>
+<path d="M24 258h331.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="367.0" y="273.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">5.7</text>
+<text x="24.0" y="306.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Denmark, with AI</text>
+<path d="M24 314h478.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="514.0" y="329.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">8.2</text>
+<text x="24.0" y="362.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Denmark, without AI</text>
+<path d="M24 370h407.5q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="443.5" y="385.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">7</text>
+<text x="24.0" y="418.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">South Korea, with AI</text>
+<path d="M24 426h331.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="367.0" y="441.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">5.7</text>
+<text x="24.0" y="474.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">South Korea, without AI</text>
+<path d="M24 482h290.5q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="326.5" y="497.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">5.01</text>
+<text x="24.0" y="528.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Sources: pmc.ncbi.nlm.nih.gov, eurekalert.org, ideas.repec.org</text>
+</svg>

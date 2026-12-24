@@ -4,6 +4,12 @@ A record of what AI has done for humanity so far.
 
 It collects specific cases where AI has already helped people, with the evidence for each. It also records detriments, cases where AI has harmed people, and holds them to the same standard. It covers what has happened, not what AI might do one day. It is not a verdict on whether AI is good or bad overall.
 
+## Entries
+
+The [index](entries/README.md) lists every entry. Each has its own folder, grouped by field, with its sources and caveats. Where there are numbers, each main claim has a CSV and a simple chart, so you can check it yourself. See [the Nazca geoglyphs](entries/culture/nazca-geoglyphs/README.md) for an example.
+
+To add one, copy [the template](entries/TEMPLATE) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Does it belong here?
 
 An achievement or detriment qualifies if the answer to all five questions is yes:
@@ -32,7 +38,7 @@ Helping one person counts, and so does helping a small group. These don't count 
 
 - the number of users or downloads
 - money raised, company profits or lower costs that reach nobody else
-- a high score on a test
+- a high score by an AI system on a test or benchmark
 - a prize or a product launch
 
 If the harm found could cancel out the benefit, don't list the case as an achievement until better evidence settles it.
@@ -41,16 +47,16 @@ If the harm found could cancel out the benefit, don't list the case as an achiev
 
 A detriment is a real harm to people that AI caused or made worse, such as injury, a wrongful arrest, lost income, unfair treatment or a loss of privacy. A feared or predicted harm doesn't count, and neither does an error that was caught before it affected anyone.
 
-Record a harm as its own entry when it meets the five questions by itself. If it is a side effect of an achievement, put it in that entry's caveats.
+Record a harm as its own entry when it meets the five questions by itself. If it is a side effect of an achievement, put it in that entry's caveats. Label harms direct or indirect in the same way as benefits.
 
 ### What evidence an entry needs
 
 - **At least one primary source** that reports the result: a study, trial, official report or dataset. News articles and press releases can add context but are not enough alone.
-- **More than one source wherever possible**, ideally from people who didn't build or sell the system. If only one source exists, say so.
+- **More than one source wherever possible**, ideally including one from people who didn't build, sell or fund the system. If a claim rests on one source, say so beside it.
 - **A source for every figure and factual claim**, opened and read by the person who wrote the entry. If you could read only an abstract or a preprint, say so.
 - **Who did the measuring.** A result reported only by the people who built or sell the system can be included, but the entry must say so.
-- **The strength of the evidence.** Weaker evidence is allowed if the entry labels it clearly.
-- **The data behind the claims.** Wherever there are numbers, include them as CSV files with simple graphs that show the benefit or harm over time, or its impact. Use as many as the claims need, and name the source of each number, so a reader can check the claims for themselves.
+- **The strength of the evidence.** Label every entry `strong`, `moderate` or `early`. Weaker evidence is allowed if it is labeled. [CONTRIBUTING.md](CONTRIBUTING.md#details-at-the-top-of-the-file) defines the three levels.
+- **The data behind the claims.** Each main claim with numbers to compare gets its own CSV file and a simple chart that shows the benefit or harm over time, or its impact. Name the source of each number, so a reader can check the claim.
 
 ### Examples
 
@@ -71,7 +77,7 @@ These are made up to show how the rules work.
 
 **If experts disagree**, describe both sides, cite each one and don't pick a winner. Claim only the part of the benefit or harm that the evidence still supports. If the main claim is in doubt, say so at the top of the entry.
 
-**If a claim falls apart**, because its source was retracted or stronger evidence contradicts it, remove the entry and record what was removed and why.
+**If a claim falls apart**, because its source was retracted or stronger evidence contradicts it, remove the entry and record what was removed and why in [the index](entries/README.md#considered-and-left-out).
 
 **To challenge an entry**, open an issue or a pull request with a source.
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 378" width="640" height="378" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Households correctly classified as very poor or not</title>
+<rect width="640" height="378" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Households correctly classified as very poor or not</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Percent</text>
+<text x="24.0" y="82.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Random</text>
+<path d="M24 90h381.6q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="417.6" y="105.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">60</text>
+<text x="24.0" y="138.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Phone data</text>
+<path d="M24 146h439.4q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="475.4" y="161.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">69</text>
+<text x="24.0" y="194.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Spending survey</text>
+<path d="M24 202h439.4q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="475.4" y="217.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">69</text>
+<text x="24.0" y="250.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Asset survey</text>
+<path d="M24 258h458.7q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="494.7" y="273.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">72</text>
+<text x="24.0" y="306.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">Phone and surveys combined</text>
+<path d="M24 314h478.0q4.0 0 4.0 4.0v12.0q0 4.0 -4.0 4.0H24z" fill="#257de0"/>
+<text x="514.0" y="329.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">75</text>
+<text x="24.0" y="360.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Source: arxiv.org</text>
+</svg>

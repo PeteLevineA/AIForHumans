@@ -1,0 +1,3 @@
+measure,group,value,unit,source,note
+Lab structures solved starting from a prediction,Solved,208,structures,https://arxiv.org/pdf/2403.02124,Of 215
+Lab structures solved starting from a prediction,Not solved,7,structures,https://arxiv.org/pdf/2403.02124,Calculated as the remainder

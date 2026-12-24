@@ -1,0 +1,6 @@
+measure,group,value,unit,source,note
+"Speed of speech implants, by study",Moses 2021 (stroke),15.2,words per minute,https://www.Gwern.net/doc/ai/nn/cnn/2021-moses.pdf,50-word vocabulary
+"Speed of speech implants, by study",Willett 2023 (ALS),62,words per minute,https://www.nature.com/articles/s41586-023-06377-x.pdf,125000-word vocabulary
+"Speed of speech implants, by study",Metzger 2023 (stroke),78,words per minute,https://neurosurgery.ucsf.edu/news/brain-reading-devices-allow-paralysed-people-talk-using-their-thoughts,1024-word vocabulary
+"Speed of speech implants, by study",Card 2024 (ALS),31.6,words per minute,https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/,125000-word vocabulary; copying test
+"Speed of speech implants, by study","Same man at home, 2026 (ALS)",56,words per minute,https://www.eurekalert.org/news-releases/1132151,125000-word vocabulary

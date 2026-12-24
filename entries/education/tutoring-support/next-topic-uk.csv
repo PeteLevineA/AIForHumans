@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+Students who solved a problem on the next topic,Ready-made hints,56.2,percent,https://arxiv.org/pdf/2512.23633,95% interval 54.2-58.2
+Students who solved a problem on the next topic,Human tutor,60.7,percent,https://arxiv.org/pdf/2512.23633,95% interval 55.8-65.4
+Students who solved a problem on the next topic,AI tutor checked by a human,66.2,percent,https://arxiv.org/pdf/2512.23633,95% interval 61.1-71.2

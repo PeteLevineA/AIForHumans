@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+"Words decoded wrongly, by study (lower is better)",Willett 2023,23.8,percent,https://www.nature.com/articles/s41586-023-06377-x.pdf,125000-word vocabulary; 62 words per minute
+"Words decoded wrongly, by study (lower is better)",Metzger 2023 (stroke),25.5,percent,https://neurosurgery.ucsf.edu/news/brain-reading-devices-allow-paralysed-people-talk-using-their-thoughts,1024-word vocabulary; 78 words per minute
+"Words decoded wrongly, by study (lower is better)",Card 2024,2.5,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/,125000-word vocabulary; 31.6 words per minute
