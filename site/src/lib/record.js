@@ -233,6 +233,14 @@ function parseEntry(field, name) {
   };
 }
 
+/** Spread the harms evenly through the list. Each kind stays newest first. */
+function intersperse(sorted) {
+  return [true, false]
+    .flatMap((harm) => sorted.filter((e) => e.harm === harm).map((entry, i, kind) => ({ entry, at: (i + 0.5) / kind.length })))
+    .sort((a, b) => a.at - b.at)
+    .map(({ entry }) => entry);
+}
+
 let cache;
 export function entries() {
   if (cache && !import.meta.env?.DEV) return cache;
@@ -243,7 +251,7 @@ export function entries() {
       if (entry.isDirectory()) found.push(parseEntry(field.name, entry.name));
     }
   }
-  cache = found.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+  cache = intersperse(found.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug)));
   return cache;
 }
 
