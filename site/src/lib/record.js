@@ -254,6 +254,12 @@ export function dataFiles() {
       .map((file) => ({ field: e.field, slug: e.name, file, body: read(`entries/${e.slug}/${file}`) })));
 }
 
+/** The chart that stands for an entry in the list and in its preview image. */
+export const leadChart = (entry) => entry.charts.find((c) => c.rows.length <= 4) ?? entry.charts[0];
+
+/** The order of the home page's chart of every number: by field, then date. */
+export const skylineOrder = (all) => [...all].sort((a, b) => a.field.localeCompare(b.field) || a.harm - b.harm || a.date.localeCompare(b.date));
+
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export function date(value) {
   const [y, m, d] = value.split('-');

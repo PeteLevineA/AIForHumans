@@ -1,8 +1,9 @@
 ---
 // One entry on the home page. The whole band is the link, and it grows into the entry's page.
+import { leadChart } from '../lib/record.js';
 import Tags from './Tags.astro';
 const { entry, next = false } = Astro.props;
-const chart = entry.charts.find((c) => c.rows.length <= 4) ?? entry.charts[0];
+const chart = leadChart(entry);
 const shown = chart?.rows.slice(0, 4) ?? [];
 ---
 <a class="band" href={entry.url} data-field={entry.field} data-harm={entry.harm ? '' : undefined}
