@@ -64,6 +64,7 @@ If nothing fits, suggest a new field in your pull request.
 | `date` | When it happened or was published, as `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Say which in the text if it isn't obvious. |
 | `evidence` | `strong`, `moderate` or `early` |
 | `last_checked` | The day you last opened every source, as `YYYY-MM-DD` |
+| `lead_chart` | Optional. The CSV whose chart stands for the entry in the website's list and link previews, such as `discovery-rate.csv`. Without it, the first chart is used. Pick one that matches the title. |
 
 Evidence levels describe how well the benefit or harm is shown, not how important it is:
 

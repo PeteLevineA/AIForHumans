@@ -6,6 +6,7 @@ field: weather-and-disasters
 date: 2024-03-20
 evidence: early
 last_checked: 2026-12-24
+lead_chart: accuracy-dispute.csv
 ---
 
 # AI flood forecasts give people earlier warnings, but how accurate they are is disputed

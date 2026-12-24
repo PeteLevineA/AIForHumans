@@ -1,3 +1,3 @@
 measure,group,value,unit,source,note
 "Accuracy score for five-year floods, 0 to 1 (F1, higher is better)",Timing within two days (Google's method),0.42,score (median),https://harvest.usask.ca/server/api/core/bitstreams/04dddf91-66a4-44aa-89ea-fe58bbb7beee/content,About 0.42
-"Accuracy score for five-year floods, 0 to 1 (F1, higher is better)",Timing on the same day (stricter),0.2,score (median),https://harvest.usask.ca/server/api/core/bitstreams/04dddf91-66a4-44aa-89ea-fe58bbb7beee/content,"Source says under 0.20, so this is an upper limit"
+"Accuracy score for five-year floods, 0 to 1 (F1, higher is better)",Timing on the same day (stricter; at most),0.2,score (median),https://harvest.usask.ca/server/api/core/bitstreams/04dddf91-66a4-44aa-89ea-fe58bbb7beee/content,"Source says under 0.20, so this is an upper limit"

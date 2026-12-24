@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import satori from 'satori';
 import sharp from 'sharp';
-import { capital, entries, fieldName, leadChart, skylineOrder, SITE_NAME } from './record.js';
+import { capital, entries, fieldName, LEAD_ROWS, leadChart, skylineOrder, SITE_NAME } from './record.js';
 
 export const SIZE = { width: 1200, height: 630 };
 const INK = '#15120f';
@@ -39,6 +39,7 @@ const pill = (text, background, solid) =>
 export function entryImage(entry) {
   const ground = color(entry);
   const chart = leadChart(entry);
+  const full = chart?.rows.length >= LEAD_ROWS; // Tighter spacing keeps the longest charts clear of the labels.
   const length = entry.title.length;
   const size = length > 95 ? 50 : length > 75 ? 56 : 62;
   return png(page(ground,
@@ -46,14 +47,14 @@ export function entryImage(entry) {
       // One box per word, so a line never breaks inside "X-ray".
       box({ width: chart ? 620 : 1000, flexWrap: 'wrap', alignContent: 'flex-start', columnGap: '0.23em', fontSize: size, lineHeight: 1.06, fontWeight: 800, letterSpacing: '-0.025em' },
         entry.title.split(/\s+/).map((word) => box({ whiteSpace: 'nowrap' }, word))),
-      chart && box({ width: 410, flexDirection: 'column', gap: 13, paddingTop: 8 },
+      chart && box({ width: 410, flexDirection: 'column', gap: full ? 8 : 13, paddingTop: full ? 0 : 8 },
         box({ fontSize: 24, lineHeight: 1.2, fontWeight: 800 }, chart.measure),
-        chart.rows.slice(0, 4).map((r) => box({ flexDirection: 'column', gap: 4 },
+        chart.rows.slice(0, LEAD_ROWS).map((r) => box({ flexDirection: 'column', gap: 4 },
           box({ fontSize: 20, lineHeight: 1.2 }, r.group),
           box({ alignItems: 'center', gap: 12 },
-            box({ width: Math.max(r.share * 270, 3), height: 26, background: INK, borderRadius: '0 5px 5px 0' }),
+            box({ width: Math.max(r.share * 270, 3), height: full ? 20 : 26, background: INK, borderRadius: '0 5px 5px 0' }),
             box({ fontSize: 26, fontWeight: 800 }, r.label)))),
-        box({ fontSize: 20 }, [chart.unit, chart.hint, chart.rows.length > 4 && `first 4 of ${chart.rows.length} shown`].filter(Boolean).join(', ')))),
+        box({ fontSize: 20 }, [chart.unit, chart.hint, chart.rows.length > LEAD_ROWS && `first ${LEAD_ROWS} of ${chart.rows.length} shown`].filter(Boolean).join(', ')))),
     box({ justifyContent: 'space-between', alignItems: 'center' },
       box({ gap: 10 }, pill(entry.harm ? 'Harmed' : 'Helped', ground, true), pill(fieldName(entry.field)), pill(`${capital(entry.evidence)} evidence`), entry.disputed && pill('Disputed')),
       box({ fontSize: 23, fontWeight: 800, whiteSpace: 'nowrap' }, SITE_NAME))));
