@@ -40,10 +40,11 @@ If the harm found could cancel out the benefit, leave the achievement out until 
 ### What evidence an entry needs
 
 - **At least one primary source** that reports the result: a study, trial, official report or dataset. News articles and press releases can add context but are not enough alone.
+- **More than one source wherever possible**, ideally from people who didn't build or sell the system. If only one source exists, say so.
 - **A source for every figure and factual claim**, opened and read by the person who wrote the entry. If you could read only an abstract or a preprint, say so.
 - **Who did the measuring.** A result reported only by the people who built or sell the system can be included, but the entry must say so.
 - **The strength of the evidence.** Weaker evidence is allowed if the entry labels it clearly.
-- **The numbers, where there are any.** Include them as a CSV file with a simple graph that shows the benefit over time or its impact.
+- **The data behind the claims.** Wherever there are numbers, include them as CSV files with simple graphs that show the benefit over time or its impact. Use as many as the claims need, and name the source of each number, so a reader can check the claims for themselves.
 
 ### Examples
 
