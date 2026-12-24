@@ -1,0 +1,10 @@
+---
+import { capital, fieldName } from '../lib/record.js';
+const { entry } = Astro.props;
+---
+<span class="tags">
+  <span class="tag solid">{entry.harm ? 'Harmed' : 'Helped'}</span>
+  <span class="tag">{fieldName(entry.field)}</span>
+  <span class="tag">{capital(entry.evidence)} evidence</span>
+  {entry.disputed && <span class="tag">Disputed</span>}
+</span>

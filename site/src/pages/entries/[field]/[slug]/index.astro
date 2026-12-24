@@ -1,0 +1,87 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Band from '../../../../components/Band.astro';
+import Bar from '../../../../components/Bar.astro';
+import Chart from '../../../../components/Chart.astro';
+import Footer from '../../../../components/Footer.astro';
+import Tags from '../../../../components/Tags.astro';
+import { capital, date, entries, evidenceLevels } from '../../../../lib/record.js';
+
+export function getStaticPaths() {
+  const all = entries();
+  return all.map((entry, i) => ({ params: { field: entry.field, slug: entry.name }, props: { entry, next: all[(i + 1) % all.length] } }));
+}
+const { entry, next } = Astro.props;
+const definition = evidenceLevels()[entry.evidence];
+const effect = {
+  direct: entry.harm ? 'People’s lives were changed for the worse' : 'People’s lives changed',
+  indirect: entry.harm ? 'People got something worse, such as poorer air or service' : 'People got a better tool, service or discovery',
+}[entry.effect];
+const description = `${entry.title}. ${entry.claims.length} claims with ${entry.charts.length} charts and ${entry.sources.length} sources.`;
+---
+<Base title={entry.title} description={description} field={entry.field} harm={entry.harm}>
+  <article>
+    <Bar href={entry.github} label="View on GitHub" />
+    <header class="head">
+      <div class="head-in rise">
+        <Tags entry={entry} />
+        <h1 tabindex="-1">{entry.title}</h1>
+        <dl class="facts">
+          <div><dt>Date</dt><dd>{date(entry.date)}</dd></div>
+          <div><dt>Effect</dt><dd>{capital(entry.effect)}<small>{effect}</small></dd></div>
+          <div><dt>Evidence</dt><dd>{capital(entry.evidence)}<small>{capital(definition)}</small></dd></div>
+          <div><dt>Sources last checked</dt><dd>{date(entry.last_checked)}</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="intro wrap">
+      <section><h2>What happened</h2><div class="prose" set:html={entry.happened} /></section>
+      {entry.who && <section><h2>{entry.who.heading}</h2><div class="prose" set:html={entry.who.html} /></section>}
+    </div>
+
+    <section class="wrap" aria-label="Evidence">
+      <h2 class="big">Evidence</h2>
+      {entry.claims.map((claim) => (
+        <section class:list={['claim', { plain: !claim.chart }]} id={claim.id}>
+          {claim.chart && <div class="panel"><Chart chart={claim.chart} /></div>}
+          <div class="claim-text reveal">
+            <h3>{claim.heading}</h3>
+            {(claim.single || claim.disagree) && <p class="flags">{claim.single && <span class="flag">Rests on one source</span>}{claim.disagree && <span class="flag">Sources disagree</span>}</p>}
+            <div class="prose" set:html={claim.html} />
+          </div>
+          <div class="claim-links reveal">
+            <div class="prose source-note" set:html={claim.sourceNote} />
+            <ul class="refs">
+              {claim.sources.map((s) => (
+                <li>
+                  <span class="ref-n">{s.n}</span>
+                  <span>
+                    {s.urls[0] ? <a href={s.urls[0]} target="_blank" rel="noopener">{s.title ?? s.by}</a> : (s.title ?? s.by)}
+                    <small>{[s.title && s.by, s.host, s.type].filter(Boolean).join(' · ')}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {claim.chart && (
+              <p class="files">
+                <a href={claim.chart.csv} download>Download {claim.chart.name}</a>
+                <a href={claim.chart.svg} target="_blank" rel="noopener">Chart image</a>
+              </p>
+            )}
+          </div>
+        </section>
+      ))}
+    </section>
+
+    <section class="caveats"><div class="wrap"><h2 class="big">Caveats</h2><div class="prose" set:html={entry.caveats} /></div></section>
+
+    <section class="wrap all-sources">
+      <h2 class="big">Sources</h2>
+      <ol>{entry.sources.map((s) => <li id={`${entry.name}-source-${s.n}`} value={s.n}><span class="ref-n">{s.n}</span><span class="prose" set:html={s.html} /></li>)}</ol>
+      <p class="files"><a href={entry.folder} target="_blank" rel="noopener">All files for this entry on GitHub</a></p>
+    </section>
+  </article>
+  <nav class="bands next" aria-label="Next entry"><Band entry={next} next /></nav>
+  <Footer />
+</Base>

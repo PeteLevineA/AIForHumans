@@ -1,6 +1,6 @@
-# AIForHumans
+# What AI Has Done for Us
 
-A record of what AI has done for humanity so far.
+A record of what AI has done for humanity so far. Browse it at [whataihasdoneforus.netlify.app](https://whataihasdoneforus.netlify.app/).
 
 It collects specific cases where AI has already helped people, with the evidence for each. It also records detriments, cases where AI has harmed people, and holds them to the same standard. It covers what has happened, not what AI might do one day. It is not a verdict on whether AI is good or bad overall.
 
@@ -81,6 +81,18 @@ These are made up to show how the rules work.
 
 **To challenge an entry**, open an issue or a pull request with a source.
 
+## The website
+
+[The website](https://whataihasdoneforus.netlify.app/) is built from the files in `entries/`, so a new or changed entry appears there once it is merged into `main`. Its code is in [`site`](site), and Netlify's settings are in [`netlify.toml`](netlify.toml). To run it yourself, with Node 22.23.4 or later in the 22 series:
+
+```
+cd site
+npm ci
+npm run dev
+```
+
+If an entry is missing a section or cites a source that isn't in its list, the build stops and names the file, and the live site stays as it was.
+
 ## License
 
 Copyright (c) 2026 Peter Levine
@@ -92,4 +104,4 @@ Quotations, images, and other material from third parties remain under their own
 
 To give credit, you can use:
 
-> "AIForHumans" by Peter Levine, https://github.com/PeteLevineA/AIForHumans, licensed under CC BY 4.0.
+> "What AI Has Done for Us" by Peter Levine, https://github.com/PeteLevineA/AIForHumans, licensed under CC BY 4.0.

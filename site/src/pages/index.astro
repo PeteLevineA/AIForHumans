@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Band from '../components/Band.astro';
+import Footer from '../components/Footer.astro';
+import { capital, entries, fieldName, REPO, SITE_NAME } from '../lib/record.js';
+
+const all = entries();
+const helped = all.filter((e) => !e.harm), harmed = all.filter((e) => e.harm);
+const charts = all.reduce((n, e) => n + e.charts.length, 0);
+const sources = all.reduce((n, e) => n + e.sources.length, 0);
+const fields = [...new Set(all.map((e) => e.field))].sort();
+const levels = ['strong', 'moderate', 'early'].filter((l) => all.some((e) => e.evidence === l));
+const lines = ['What AI Has', 'Done for Us'];
+const skyline = [...helped, ...harmed].sort((a, b) => a.field.localeCompare(b.field) || a.date.localeCompare(b.date));
+const description = `${all.length} documented cases where AI has already helped or harmed people, with the numbers, charts, data files and sources for each.`;
+---
+<Base description={description}>
+  <header class="hero">
+    <nav class="nav" aria-label="Site">
+      <a href="/data/" data-origin>Data and sources</a>
+      <a href="/method/" data-origin>Method</a>
+      <a href={REPO} target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <h1 class="title" aria-label={SITE_NAME} tabindex="-1">
+      {lines.map((line) => <span class="title-line" aria-hidden="true">{[...line].map((c) => <span class="ch">{c === ' ' ? '\u00a0' : c}</span>)}</span>)}
+    </h1>
+    <p class="lede">
+      {all.length} documented cases where AI has already {harmed.length ? 'helped or harmed' : 'helped'} people, with {charts} charts and {sources} linked sources.
+    </p>
+
+    <div class:list={['skyline', { 'has-harm': harmed.length > 0 }]} role="group" aria-label="Every number in the record, by entry">
+      <div class="towers">
+      {skyline.map((e) => (
+        <a href={e.url} class="tower" data-field={e.field} data-harm={e.harm ? '' : undefined} aria-label={e.title}
+          style={`flex-grow:${e.charts.reduce((n, c) => n + c.rows.length + 0.6, 0)}`} data-title={e.title}>
+          {e.charts.map((c) => (
+            <span class="block" style={`flex-grow:${c.rows.length}`}>
+              {c.rows.map((r) => <i class="pin" style={`--h:${Math.max(r.share, 0.02)}`} data-measure={c.measure} data-group={r.group} data-value={r.label} data-unit={c.unitText}></i>)}
+            </span>
+          ))}
+        </a>
+      ))}
+      </div>
+    </div>
+    <p class="readout" data-readout>
+      <span class="readout-help">Each bar is one number from the record, scaled to the largest in its own chart. {harmed.length ? 'Cases that helped rise and cases that harmed hang down.' : ''} Point at a bar to read it, and select it to open the case.</span>
+      <span class="readout-live" aria-hidden="true"></span>
+    </p>
+  </header>
+
+  <main>
+    <form class="filters" role="search" data-filters>
+      {harmed.length > 0 && (
+        <fieldset>
+          <legend class="sr">Show</legend>
+          {[['', `All ${all.length}`], ['achievement', `Helped ${helped.length}`], ['detriment', `Harmed ${harmed.length}`]].map(([value, label]) => (
+            <label class="pill"><input type="radio" name="kind" value={value} checked={!value} /><span>{label}</span></label>
+          ))}
+        </fieldset>
+      )}
+      <label><span class="sr">Field</span>
+        <select name="field" id="filter-field"><option value="">All fields</option>{fields.map((f) => <option value={f}>{fieldName(f)}</option>)}</select>
+      </label>
+      <label><span class="sr">Evidence</span>
+        <select name="evidence" id="filter-evidence"><option value="">Any evidence</option>{levels.map((l) => <option value={l}>{capital(l)} evidence</option>)}</select>
+      </label>
+      <label class="search"><span class="sr">Search the cases</span><input type="search" name="q" id="filter-q" placeholder="Search the cases" autocomplete="off" /></label>
+    </form>
+    <p class="none" role="status" data-status></p>
+    <div class="bands" data-bands>
+      {all.map((e) => <Band entry={e} />)}
+    </div>
+  </main>
+  <Footer />
+</Base>

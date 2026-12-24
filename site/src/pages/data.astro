@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Bar from '../components/Bar.astro';
+import Footer from '../components/Footer.astro';
+import { entries, REPO } from '../lib/record.js';
+
+const all = entries();
+const charts = all.reduce((n, e) => n + e.charts.length, 0);
+const sources = all.reduce((n, e) => n + e.sources.length, 0);
+---
+<Base title="Data and sources" description={`All ${charts} data files and ${sources} sources behind the record.`}>
+  <Bar href={`${REPO}/tree/main/entries`} label="Browse on GitHub" />
+  <main class="wrap page">
+    <div class="rise">
+      <h1 tabindex="-1">Data and sources</h1>
+      <p class="lede">All {charts} data files and {sources} sources behind the record, listed by case.</p>
+      <label class="search"><span class="sr">Search data and sources</span><input type="search" id="data-q" placeholder="Search data and sources" autocomplete="off" data-find /></label>
+      <p class="none" role="status" data-status></p>
+    </div>
+    {all.map((e) => (
+      <section class="ledger" data-field={e.field} data-harm={e.harm ? '' : undefined} data-group>
+        <h2><a href={e.url}>{e.title}</a></h2>
+        <div class="ledger-cols">
+          <div>
+            <h3>Data files</h3>
+            <ul>
+              {e.claims.filter((c) => c.chart).map((c) => (
+                <li data-find-item>
+                  <span class="spark" data-chart aria-hidden="true">{c.chart.rows.map((r, i) => <i style={`--h:${Math.max(r.share, 0.04)};--i:${i}`}></i>)}</span>
+                  <span>{c.chart.measure}<small><a href={c.chart.csv} download>{c.chart.name}</a><a href={c.chart.svg} target="_blank" rel="noopener">Chart image</a></small></span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>Sources</h3>
+            <ul>{e.sources.map((s) => <li data-find-item><span class="ref-n">{s.n}</span><span class="prose" set:html={s.html} /></li>)}</ul>
+          </div>
+        </div>
+      </section>
+    ))}
+  </main>
+  <Footer />
+</Base>

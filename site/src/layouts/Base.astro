@@ -1,0 +1,39 @@
+---
+import '@fontsource-variable/mona-sans/wdth.css';
+import '../styles/global.css';
+import { SITE_NAME } from '../lib/record.js';
+
+const { title, description, field = '', harm = false } = Astro.props;
+const full = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title ?? SITE_NAME} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <script is:inline>
+      // Things that animate in start hidden only when the script that reveals them is running.
+      document.documentElement.classList.add('js');
+      setTimeout(function () { if (!window.appReady) document.documentElement.classList.remove('js'); }, 4000);
+    </script>
+  </head>
+  <body>
+    <div id="base">
+      <div class="view" data-field={field || undefined} data-harm={harm ? '' : undefined}>
+        <slot />
+      </div>
+    </div>
+    <script>import '../scripts/app.js';</script>
+  </body>
+</html>
