@@ -50,7 +50,7 @@ Record a harm as its own entry when it meets the five questions by itself. If it
 - **A source for every figure and factual claim**, opened and read by the person who wrote the entry. If you could read only an abstract or a preprint, say so.
 - **Who did the measuring.** A result reported only by the people who built or sell the system can be included, but the entry must say so.
 - **The strength of the evidence.** Weaker evidence is allowed if the entry labels it clearly.
-- **The data behind the claims.** Wherever there are numbers, include them as CSV files with simple graphs that show the benefit over time or its impact. Use as many as the claims need, and name the source of each number, so a reader can check the claims for themselves.
+- **The data behind the claims.** Wherever there are numbers, include them as CSV files with simple graphs that show the benefit or harm over time, or its impact. Use as many as the claims need, and name the source of each number, so a reader can check the claims for themselves.
 
 ### Examples
 
