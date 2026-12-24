@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Bar from '../components/Bar.astro';
+import Footer from '../components/Footer.astro';
+import { capital, evidenceLevels, REPO, section } from '../lib/record.js';
+
+const parts = [
+  ['Does it belong here?', section('README.md', 2, 'Does it belong here?')],
+  ['Caveats and disputed claims', section('README.md', 2, 'Caveats and disputed claims')],
+  ['How the sources were read', section('entries/README.md', 2, 'How the sources were read')],
+  ['Considered and left out', section('entries/README.md', 2, 'Considered and left out')],
+].filter(([, body]) => body);
+const levels = Object.entries(evidenceLevels()).filter(([, text]) => text);
+---
+<Base title="How entries are chosen" description="What qualifies for the record, how strong the evidence has to be, and what was left out.">
+  <Bar href={`${REPO}/blob/main/CONTRIBUTING.md`} label="Full guide on GitHub" />
+  <main class="wrap page method">
+    <h1 class="rise" tabindex="-1">How entries are chosen</h1>
+    {levels.length > 0 && <h2 class="levels-title rise">Strength of evidence</h2>}
+    {levels.length > 0 && (
+      <dl class="levels rise">{levels.map(([name, text]) => <div><dt>{capital(name)}</dt><dd>{capital(text)}</dd></div>)}</dl>
+    )}
+    {parts.map(([title, body]) => <section class="method-part"><h2>{title}</h2><div class="prose" set:html={body} /></section>)}
+  </main>
+  <Footer />
+</Base>

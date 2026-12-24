@@ -1,0 +1,73 @@
+---
+// One claim's numbers. Every value, note and source is in the HTML, so nothing
+// depends on hovering or on the animation having run.
+const { chart } = Astro.props;
+const host = (url) => { try { return new URL(url).host.replace(/^www\./, ''); } catch { return url; } };
+
+let ticks = [], points = [], line = '', area = '';
+if (chart.overTime) {
+  const rough = chart.max / 3;
+  const power = 10 ** Math.floor(Math.log10(rough));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * power).find((s) => s >= rough * 0.999);
+  const top = step * Math.ceil(chart.max / step - 1e-9);
+  const compact = new Intl.NumberFormat('en-US', { notation: 'compact' });
+  ticks = Array.from({ length: Math.round(top / step) + 1 }, (_, i) => ({ y: 100 - (i * step / top) * 100, label: compact.format(i * step) }));
+  const first = Number(chart.rows[0].group), last = Number(chart.rows.at(-1).group);
+  let labelled = -Infinity;
+  points = chart.rows.map((r, i) => {
+    const x = ((Number(r.group) - first) / (last - first)) * 100;
+    const end = i === 0 || i === chart.rows.length - 1;
+    const show = end || (x - labelled >= 14 && 100 - x >= 14);
+    if (show) labelled = x;
+    return { ...r, x, y: 100 - (r.value / top) * 100, show, last: i === chart.rows.length - 1 };
+  });
+  // A label left of a rising line stays clear of it.
+  points.forEach((p, i) => { p.rising = i > 0 && !p.last && points[i + 1].y < p.y; });
+  line = points.map((p, i) => `${i ? 'L' : 'M'}${p.x} ${p.y}`).join('');
+  area = `${line}L100 100L0 100Z`;
+}
+---
+<figure class="chart" data-chart>
+  <figcaption>
+    <strong>{chart.measure}</strong>
+    <span>{chart.unit}{chart.hint && <> · {chart.hint}</>}</span>
+  </figcaption>
+
+  {chart.overTime && (
+    <div class="line" aria-hidden="true">
+      <div class="plot">
+        {ticks.map((t) => <i class="tick" style={`top:${t.y}%`}><b>{t.label}</b></i>)}
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path class="area" d={area} />
+          <path class="stroke" d={line} />
+        </svg>
+        {points.map((p) => (
+          <span class:list={['point', { first: p.x === 0, last: p.last, rising: p.rising }]} style={`left:${p.x}%;top:${p.y}%;--at:${p.x / 100}`} data-year={p.group}>
+            {p.show && <b>{p.label}</b>}
+          </span>
+        ))}
+        {points.filter((p) => p.show).map((p) => <span class="year" style={`left:${p.x}%`}>{p.group}</span>)}
+      </div>
+    </div>
+  )}
+
+  <div class:list={['rows', { yearly: chart.overTime }]}>
+    {chart.groups.map((g) => (
+      <div class="group">
+        {g.title && <p class="group-title">{g.title}</p>}
+        {g.items.map((r, i) => (
+          <div class="row" style={`--i:${i}`} data-year={chart.overTime ? r.group : undefined}>
+            <p class="row-label">{r.short}</p>
+            {chart.overTime
+              ? <p class="row-value">{r.label}</p>
+              : <div class="track"><i class="bar" style={`--w:${r.share}`}></i><span class="value" data-count>{r.label}</span></div>}
+            <p class="row-note">
+              {r.note && <span>{r.note}. </span>}
+              {r.sources.map((url) => <a href={url} target="_blank" rel="noopener">{host(url)}</a>)}
+            </p>
+          </div>
+        ))}
+      </div>
+    ))}
+  </div>
+</figure>

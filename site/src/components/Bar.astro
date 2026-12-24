@@ -1,0 +1,9 @@
+---
+// The bar at the top of every page that opens over the home page.
+const { href, label } = Astro.props;
+---
+<div class="topbar">
+  <a class="close" href="/" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg><span>Close</span></a>
+  {href && <a class="topbar-link" href={href} target="_blank" rel="noopener">{label}</a>}
+  <i class="progress"></i>
+</div>
