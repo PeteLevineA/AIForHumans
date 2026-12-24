@@ -2,15 +2,15 @@
 
 A record of what AI has done for humanity so far.
 
-It collects specific cases where AI has already helped people, with the evidence for each. It covers what has happened, not what AI might do one day. It is not a verdict on whether AI is good or bad overall, so each entry also says what went wrong, what it cost and what is still unknown.
+It collects specific cases where AI has already helped people, with the evidence for each. It also records detriments, cases where AI has harmed people, and holds them to the same standard. It covers what has happened, not what AI might do one day. It is not a verdict on whether AI is good or bad overall.
 
 ## Does it belong here?
 
-An achievement qualifies if the answer to all five questions is yes:
+An achievement or detriment qualifies if the answer to all five questions is yes:
 
 1. **Is it AI?** A system that learned from data, or that reasons or plans, did a meaningful part of the work.
 2. **Has it happened?** It has been used on a real problem, beyond a demonstration or benchmark.
-3. **Did it help?** You can name who benefited and what got better for them.
+3. **Did it help or harm people?** You can name who was affected and what got better or worse for them.
 4. **Can you show it?** At least one primary source reports the result.
 5. **Did the AI make a difference?** The source compares the result with what happened without the AI, or explains what the AI contributed.
 
@@ -35,7 +35,13 @@ Helping one person counts, and so does helping a small group. These don't count 
 - a high score on a test
 - a prize or a product launch
 
-If the harm found could cancel out the benefit, leave the achievement out until better evidence settles it.
+If the harm found could cancel out the benefit, don't list the case as an achievement until better evidence settles it.
+
+### What counts as a detriment
+
+A detriment is a real harm to people that AI caused or made worse, such as injury, a wrongful arrest, lost income, unfair treatment or a loss of privacy. A feared or predicted harm doesn't count, and neither does an error that was caught before it affected anyone.
+
+Record a harm as its own entry when it meets the five questions by itself. If it is a side effect of an achievement, put it in that entry's caveats.
 
 ### What evidence an entry needs
 
@@ -50,19 +56,20 @@ If the harm found could cancel out the benefit, leave the achievement out until 
 
 These are made up to show how the rules work.
 
-| Achievement | Belongs? | Why |
+| Case | Belongs? | Why |
 | --- | --- | --- |
 | In a trial, a clinic using AI to read scans found more cancers than one without it, with no more false alarms | Yes | Real use, a measured improvement and a comparison |
 | Biologists used an AI model's predictions to complete a published discovery | Yes | An indirect benefit. The entry can't claim that patients were helped |
 | An AI system beats doctors on a set of exam questions | No | A test score, with nobody helped yet |
 | A company says its chatbot has helped millions of people learn | No | A user count, with no primary source showing that they learned |
+| An official inquiry found that people lost benefits they were owed because an AI system wrongly flagged them | Yes, as a detriment | Real use, a documented harm and a primary source |
 | An AI-designed medicine is about to be tested in people | Not yet | The benefit to patients is still a hope |
 
 ## Caveats and disputed claims
 
 **Every entry needs at least one caveat.** Cover what the evidence does not show, any harm or cost, who paid for the work, and whether anyone independent has confirmed it.
 
-**If experts disagree**, describe both sides, cite each one and don't pick a winner. Claim only the part of the benefit that the evidence still supports. If the main benefit is in doubt, say so at the top of the entry.
+**If experts disagree**, describe both sides, cite each one and don't pick a winner. Claim only the part of the benefit or harm that the evidence still supports. If the main claim is in doubt, say so at the top of the entry.
 
 **If a claim falls apart**, because its source was retracted or stronger evidence contradicts it, remove the entry and record what was removed and why.
 
