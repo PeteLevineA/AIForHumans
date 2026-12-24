@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+"Nitrogen oxides from gas power plants in Southaven, Mississippi (lower is better)","Colossus 2 plant, measured by satellite, February to August 2026",870,kg per hour,https://arxiv.org/pdf/2608.22153 https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208,Plus or minus 165
+"Nitrogen oxides from gas power plants in Southaven, Mississippi (lower is better)","Colossus 2 plant, expected under its permit with pollution controls",47,kg per hour,https://arxiv.org/pdf/2608.22153,"The permit covers 41 permanent turbines, not the temporary ones in use"
+"Nitrogen oxides from gas power plants in Southaven, Mississippi (lower is better)","Nearby TVA Southaven power plant, average",21,kg per hour,https://arxiv.org/pdf/2608.22153,Plus or minus 3; from monitors in the stacks and a different averaging period

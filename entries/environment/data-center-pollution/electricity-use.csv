@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+Electricity used by US data centers,2018,76,terawatt-hours per year,https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf,
+Electricity used by US data centers,2023,176,terawatt-hours per year,https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf,
+Electricity used by US data centers,2024,192,terawatt-hours per year,https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update,"From the 2025 update, which revised earlier years slightly lower"
