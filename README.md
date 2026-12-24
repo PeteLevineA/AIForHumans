@@ -2,6 +2,12 @@
 
 A record of what AI has done for humanity so far.
 
+## Entries
+
+Each achievement has its own file in [`entries/`](entries), grouped by field, with its evidence, sources and caveats. See [the Nazca geoglyphs](entries/culture/nazca-geoglyphs.md) for an example.
+
+To add one, copy [the template](entries/TEMPLATE.md) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 Copyright (c) 2026 Peter Levine
