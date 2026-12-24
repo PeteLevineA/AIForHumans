@@ -5,7 +5,7 @@ import Bar from '../../../../components/Bar.astro';
 import Chart from '../../../../components/Chart.astro';
 import Footer from '../../../../components/Footer.astro';
 import Tags from '../../../../components/Tags.astro';
-import { capital, date, entries, evidenceLevels } from '../../../../lib/record.js';
+import { capital, date, entries, evidenceLevels, leadChart } from '../../../../lib/record.js';
 
 export function getStaticPaths() {
   const all = entries();
@@ -17,9 +17,14 @@ const effect = {
   direct: entry.harm ? 'People’s lives were changed for the worse' : 'People’s lives changed',
   indirect: entry.harm ? 'People got something worse, such as poorer air or service' : 'People got a better tool, service or discovery',
 }[entry.effect];
-const description = `${entry.title}. ${entry.claims.length} claims with ${entry.charts.length} charts and ${entry.sources.length} sources.`;
+const description = [
+  `${entry.claims[0].heading}.`,
+  entry.disputed && 'Disputed.',
+  `${capital(entry.evidence)} evidence, with ${entry.charts.length} charts, ${entry.sources.length} sources and the caveats.`,
+].filter(Boolean).join(' ');
+const image = { path: `/share/${entry.slug}.png`, alt: `${entry.harm ? 'Harmed' : 'Helped'}: ${entry.title}${entry.charts.length ? `. Chart: ${leadChart(entry).measure}` : ''}` };
 ---
-<Base title={entry.title} description={description} field={entry.field} harm={entry.harm}>
+<Base title={entry.title} description={description} image={image} field={entry.field} harm={entry.harm}>
   <article>
     <Bar href={entry.github} label="View on GitHub" />
     <header class="head">
