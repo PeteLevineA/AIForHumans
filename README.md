@@ -23,7 +23,7 @@ People can have done most of the work. The entry must say what the AI did and wh
 
 ### What counts as a benefit
 
-A benefit is a real improvement for people, such as better health, safety, income, learning, access or knowledge. It can be:
+A benefit is a real improvement for people, such as better health, safety, income, learning, access or knowledge. Each entry must say which kind it shows:
 
 - **Direct:** people's lives changed, such as fewer deaths or a restored ability to communicate.
 - **Indirect:** people got a better tool or service, such as a more accurate forecast or a discovery that other researchers use. The entry must not claim the later benefits, such as lives saved, unless a source measured them.
