@@ -1,6 +1,6 @@
 # Entries
 
-Each file records one case where AI has already produced a measured result for people. Files follow the [entry template](TEMPLATE.md). The CSV beside each entry holds its key numbers.
+Each file records one case where AI has already produced a measured result for people. Three are direct benefits (hospital ECG alerts, tutoring support and the speech implant). The rest are indirect: people got a better tool or service, and later effects on their lives were not shown. Files follow the [entry template](TEMPLATE.md). The CSV files beside each entry hold the numbers behind its claims.
 
 | Entry | Date | Who benefited | Strength of evidence |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Each file records one case where AI has already produced a measured result for p
 | [Tutoring support](education/tutoring-support.md) | 2024 | US school students | Randomized trial, short-term learning (preprint) |
 | [Emergency cash in Togo](poverty-relief/togo-emergency-cash.md) | 2020–2022 | People in Togo's poorest cantons | Real program; targeting measured by simulation |
 | [Speech restored by a brain implant](accessibility/speech-neuroprosthesis.md) | 2023–2024 | One man with ALS | Single-participant study |
-| [Tuberculosis screening](health/tuberculosis-screening.md) | 2021–2025 | People screened for tuberculosis | Accuracy studies and WHO recommendation |
+| [Tuberculosis screening](health/tuberculosis-screening.md) | 2021–2025 | People screened for tuberculosis | Accuracy studies, WHO recommendation and one non-randomized field study |
 | [Flood warnings](weather-and-disasters/flood-warnings.md) | 2022–2024 | People in flood-prone areas | Accuracy study; early field trial of outreach |
 | [Weather forecasting](weather-and-disasters/weather-forecasting.md) | 2025 | National weather services and their users | Measured forecast accuracy |
 | [Protein structure prediction](science/protein-structure-prediction.md) | 2020–2024 | Researchers | Blind accuracy test and wide use |

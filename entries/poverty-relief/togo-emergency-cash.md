@@ -2,6 +2,7 @@
 title: AI and phone records helped Togo decide who should get emergency cash
 field: poverty-relief
 date: 2020-11
+benefit: indirect
 evidence: moderate
 last_checked: 2026-12-24
 ---
@@ -28,6 +29,8 @@ Share of the poorest people who would be missed by each method in the rural prog
 
 A separate randomized trial found that the cash improved food security, mental health and how people rated their economic status [3].
 
+A study of 535 phone-owning households in Afghanistan, by an overlapping team, tested the same idea. Phone data picked out the poorest households about as accurately as a survey of spending (69% each), and combining phone and survey data did better (75%) [4].
+
 **What this shows:** The method was used to pay people at scale, and it missed fewer poor people than the practical alternatives in the simulation.
 
 ## Caveats
@@ -38,9 +41,11 @@ A separate randomized trial found that the cash improved food security, mental h
 - "Poorest" was itself estimated from survey answers, not from measured spending [1].
 - People without a phone risk being left out, and use of phone records raises privacy concerns [1].
 - Accuracy falls as the model ages [1].
+- In Afghanistan, the method did no better than chance once households without phone data were counted [4].
 
 ## Sources
 
 1. Aiken, E., et al. "Machine learning and phone data can improve targeting of humanitarian aid." *Nature* 603, 864–870, 16 March 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719 (primary)
 2. J-PAL. "Using machine learning and mobile phone data to improve the speed and cost-effectiveness of social protection." https://www.povertyactionlab.org/case-study/using-machine-learning-and-mobile-phone-data-improve-speed-and-cost-effectiveness-social?lang=en (case study)
 3. Aiken, E., et al. "Estimating Impact with Surveys versus Digital Traces: Evidence from Randomized Cash Transfers in Togo." NBER working paper 31751. https://nber.org/papers/w31751 (primary). Only the abstract was read.
+4. Aiken, E., et al. "Program Targeting with Machine Learning and Mobile Phone Data: Evidence from an Anti-Poverty Intervention in Afghanistan." arXiv, June 2022. https://arxiv.org/pdf/2206.11400 (primary). This is a preprint.

@@ -1,6 +1,4 @@
 measure,group,value,unit,source,note
-Interval cancers,With AI,1.55,per 1000 women,https://www.eurekalert.org/news-releases/1114399,82 of 53043
-Interval cancers,Standard,1.76,per 1000 women,https://www.eurekalert.org/news-releases/1114399,93 of 52872; difference not shown to be a reduction
 Sensitivity,With AI,80.5,percent,https://lup.lub.lu.se/record/7851a699-d9c4-4263-93dc-b29779d5b8d4,
 Sensitivity,Standard,73.8,percent,https://lup.lub.lu.se/record/7851a699-d9c4-4263-93dc-b29779d5b8d4,
 Specificity,With AI,98.5,percent,https://lup.lub.lu.se/record/7851a699-d9c4-4263-93dc-b29779d5b8d4,

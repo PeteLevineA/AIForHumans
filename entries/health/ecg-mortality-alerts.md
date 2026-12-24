@@ -2,6 +2,7 @@
 title: AI alerts from hospital heart tracings were followed by fewer deaths in a randomized trial
 field: health
 date: 2024-04-29
+benefit: direct
 evidence: strong
 last_checked: 2026-12-24
 ---
@@ -19,6 +20,8 @@ Hospital patients in Taiwan, mainly those the AI flagged as high risk. The trial
 - Deaths from any cause within 90 days: 3.6% with alerts and 4.3% without (hazard ratio 0.83, 95% CI 0.70–0.99) [1].
 - Among patients with a high-risk ECG: hazard ratio 0.69 (95% CI 0.53–0.90) [1].
 
+A different team ran an earlier randomized trial in US primary care, with 22,641 patients and a different AI tool that looks for a weak heart pump. New diagnoses within 90 days rose from 1.6% to 2.1% (odds ratio 1.32, 95% CI 1.01–1.61) [4].
+
 **What this shows:** In this trial, fewer patients died within 90 days when doctors received the alerts.
 
 ## Caveats
@@ -27,9 +30,11 @@ Hospital patients in Taiwan, mainly those the AI flagged as high risk. The trial
 - The confidence interval for the main result comes close to no effect.
 - One country, 90 days of follow-up. Deaths outside the hospital may have been missed [2].
 - The institution licensed the algorithm to a company, and several authors may benefit financially [1].
+- The US trial measured diagnoses, not deaths, so it supports the usefulness of AI-read ECGs but does not confirm the mortality result. Its algorithm was also licensed to a company [4].
 
 ## Sources
 
 1. Lin, C., et al. "AI-enabled electrocardiography alert intervention and all-cause mortality: a pragmatic randomized clinical trial." *Nature Medicine* 30, 1461–1470, 29 April 2024. https://link.springer.com/10.1038/s41591-024-02961-4 (primary). Only the abstract and supporting sections were read.
 2. Hsieh, P.-H., et al. "Economic analysis of an AI-enabled ECG alert system: impact on mortality outcomes from a pragmatic randomized trial." *npj Digital Medicine* 8, 348, 11 June 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136 (primary)
 3. American Heart Association. "Can EKGs read by AI save lives? It's possible, researchers say." 6 November 2023. https://heart.org/en/news/2023/11/06/can-ekgs-read-by-ai-save-lives-its-possible-researchers-say (news, before publication)
+4. Yao, X., et al. "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial." *Nature Medicine* 27, 815–819, 2021. https://www.nature.com/articles/s41591-021-01335-4 (primary)

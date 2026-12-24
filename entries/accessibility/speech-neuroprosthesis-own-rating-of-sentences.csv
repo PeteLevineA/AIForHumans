@@ -1,0 +1,4 @@
+measure,group,value,unit,source,note
+Sentences in his own conversations,Fully correct,52.9,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/,21829 sentences
+Sentences in his own conversations,Mostly correct,32.3,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/,
+Sentences in his own conversations,Incorrect,14.8,percent,https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/,Calculated as the remainder

@@ -1,5 +1,0 @@
-measure,group,value,unit,source,note
-"Median backbone error, CASP14",AlphaFold,0.96,angstrom,https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/,Lower is better
-"Median backbone error, CASP14",Next best method,2.8,angstrom,https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/,Lower is better
-Structures in free database,2021,360000,structures,https://www.embl.org/news/science/alphafold-wins-nobel-prize-chemistry-2024/,Just over 360000 at launch
-Structures in free database,2024,200000000,structures,https://www.embl.org/news/science/alphafold-wins-nobel-prize-chemistry-2024/,As reported October 2024

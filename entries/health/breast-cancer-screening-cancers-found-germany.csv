@@ -1,0 +1,5 @@
+measure,group,value,unit,source,note
+Cancers found,With AI,6.7,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Not randomized
+Cancers found,Without AI,5.7,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Not randomized
+Called back for tests,With AI,37.4,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Difference not significant
+Called back for tests,Without AI,38.3,per 1000 women,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/,Difference not significant

@@ -1,0 +1,6 @@
+measure,group,value,unit,source,note
+Households correctly classified,Random,60,percent,https://arxiv.org/pdf/2206.11400,535 phone-owning households
+Households correctly classified,Phone data,69,percent,https://arxiv.org/pdf/2206.11400,535 phone-owning households
+Households correctly classified,Spending survey,69,percent,https://arxiv.org/pdf/2206.11400,535 phone-owning households
+Households correctly classified,Asset survey,72,percent,https://arxiv.org/pdf/2206.11400,535 phone-owning households
+Households correctly classified,Phone and surveys combined,75,percent,https://arxiv.org/pdf/2206.11400,535 phone-owning households
