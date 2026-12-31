@@ -45,6 +45,14 @@ Source: [8] only, reporting an analysis by Oxford Economics. Data: [claims-drop.
 
 Sources: [5], [10], [11], with one main source for each incident. Data: [people-affected.csv](people-affected.csv)
 
+### A crypto exchange says a thief used AI to steal about $13.58 million
+
+![Withdrawals the attacker tried to make from Paribu](paribu-withdrawals.svg)
+
+On 22 December 2026, an attacker sent 39 withdrawals from the Turkish exchange Paribu in about 12 minutes. The exchange's custody system blocked another 214. Paribu's preliminary report says AI played an active and decisive part in finding the weak points and analyzing the code. The way in was a flaw in a security product made by another company. Customers could not withdraw anything for about 14.5 hours. Paribu says the loss did not reduce their balances [14].
+
+Source: [14] only, from the company that was attacked. News reports [15] repeat its account. Data: [paribu-withdrawals.csv](paribu-withdrawals.csv)
+
 ### Attackers used Claude to steal data and extort organizations
 
 Anthropic reported in August 2025 that one attacker used Claude, its AI, against at least 17 organizations, to break into networks, choose which data to steal and write ransom demands. Targets included healthcare and emergency services, and some demands were above $500,000 [12]. In September 2026 it reported that a hacktivist used Claude to help build attack tools and took about 140,000 records, including some on people's political opinions [9].
@@ -56,6 +64,8 @@ Sources: [9], [12], both from Anthropic.
 - **The AI link is not proven in every state.** Maryland's governor called the attacks "AI-driven" [4], but New Jersey's statement does not mention AI [13]. The figure of 17 states comes from an unnamed official quoted by the Associated Press, which said the type of AI was unknown and that the attacks might not be related [3].
 - **AI sped up familiar methods.** CISA says these tools make attacks faster and larger but do not change the techniques or the weaknesses they target [6]. Some of these attacks might have happened anyway.
 - **Meta blames ordinary code for the Instagram case.** It says the AI tool worked as designed and that a separate piece of code failed to check the email address [11].
+- **Paribu's AI claim has not been independently confirmed.** Its report has not identified the tool, saying only that there is reasonable suspicion of an AI model with its safety limits removed, or an AI attack tool. It also says its findings may change [14].
+- **Paribu's own AI-built software is not known to be involved.** On the day of the attack, news coverage described how its HR team had built an HR app with AI [16]. The report does not mention that app or any AI-written code [14].
 - **Anthropic reported on misuse of its own product.** No independent confirmation of its two cases was found. This entry was drafted with Claude, which Anthropic makes.
 - **Investigations are still open**, so numbers may change.
 
@@ -74,3 +84,6 @@ Sources: [9], [12], both from Anthropic.
 11. SecurityWeek. "Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse." 8 June 2026. https://www.securityweek.com/meta-says-20000-instagram-accounts-hacked-via-ai-tool-abuse/, with Meta's explanation also at https://hackread.com/instagram-recovery-tool-bug-accounts-password-reset/ (news)
 12. Anthropic. "Detecting and countering misuse of AI: August 2025." https://www.anthropic.com/news/detecting-countering-misuse-aug-2025 (primary, from the AI's maker)
 13. New Jersey Department of Labor and Workforce Development. Statement, 10 December 2026. https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml (primary)
+14. Paribu. Preliminary findings report on the attack of 22 December 2026, in Turkish. https://www.paribu.com/22-aralik-2026-on-bulgu-raporu (primary, from the company that was attacked)
+15. Cointelegraph. Report on the $13.6 million theft from Paribu, 23 December 2026. https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals (news)
+16. Webrazzi. Report on how Paribu builds its own software with AI, 22 December 2026, in Turkish. https://webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi (news)

@@ -23,7 +23,7 @@ Each entry records one case where AI has already helped or harmed people. Achiev
 | Entry | Date | Who was harmed | Strength of evidence |
 | --- | --- | --- | --- |
 | [Job losses](work/ai-job-losses/README.md) | 2022–2026 | US workers, especially those in their early twenties | Employers' stated reasons and payroll data; AI's role is disputed |
-| [AI-assisted cyberattacks](safety/ai-assisted-cyberattacks/README.md) | 2025–2026 | People claiming benefits in Kansas, and others whose data was taken | Official reports; AI's role is unproven in some states |
+| [AI-assisted cyberattacks](safety/ai-assisted-cyberattacks/README.md) | 2025–2026 | People claiming benefits in Kansas, and others whose data or money was taken | Official and company reports; AI's role is unproven in some cases |
 | [Data center pollution](environment/data-center-pollution/README.md) | 2018–2026 | People near an AI data center's gas turbines, and the climate | One satellite study and national estimates; health effects not measured |
 
 ## How the sources were read
